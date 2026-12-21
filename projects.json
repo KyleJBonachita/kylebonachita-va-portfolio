@@ -214,6 +214,11 @@
           "caption": "Conceptual preview from the earlier portfolio; no production records shown."
         }
       ],
+      "demo": {
+        "href": "https://script.google.com/macros/s/AKfycbxdm_y1VZHOa-0--XIyxjdVdjc13S0vk3z4Y5_9r9t8gN7H9lHFGByY4Dj2gZxh3wFi/exec",
+        "label": "Try demo",
+        "note": "Opens the live Session Hub in a new tab. Google may ask you to sign in."
+      },
       "workflow": [
         {
           "title": "Enter session",

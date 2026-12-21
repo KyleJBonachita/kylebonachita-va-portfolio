@@ -80,7 +80,9 @@ def render_card(project: dict) -> str:
     esc = html.escape
     image = project["slides"][0]
     detail = "./" + project["detail"]
-    demo = "./" + project["demo"]["href"]
+    external_demo = bool(urlsplit(project["demo"]["href"]).scheme)
+    demo = project["demo"]["href"] if external_demo else "./" + project["demo"]["href"]
+    demo_target = ' target="_blank" rel="noopener noreferrer"' if external_demo else ""
     visual_class = {"automation": "visual--automation", "web-development": "visual--web", "data-operations": "visual--data"}[project["category"]]
     card_class = "chapter-project"
     stack = "".join(f"<li>{esc(skill)}</li>" for skill in project["stack"])
@@ -96,7 +98,7 @@ def render_card(project: dict) -> str:
         f'<h3>{esc(project["title"])}</h3><p>{esc(project["summary"])}</p><ul class="project-skills" aria-label="Skills used">{stack}</ul>'
         f'<div class="chapter-project-actions">'
         f'<a class="chapter-project-link" href="{esc(detail)}">See more <span aria-hidden="true">↗</span></a>'
-        f'<a class="chapter-project-demo" href="{esc(demo)}">Try demo <span aria-hidden="true">↗</span></a>'
+        f'<a class="chapter-project-demo" href="{esc(demo)}"{demo_target}>Try demo <span aria-hidden="true">↗</span></a>'
         f'{code_link}'
         f'</div></div>\n'
         '          </article>'
@@ -161,7 +163,11 @@ def main() -> None:
                 "label": "Try demo",
                 "note": "Guided sample with invented data, not the live system",
             }
-        if not safe_local_path(project["demo"]["href"]).is_file():
+        demo = urlsplit(project["demo"]["href"])
+        if demo.scheme or demo.netloc:
+            if demo.scheme != "https" or demo.netloc != "script.google.com" or not demo.path.startswith("/macros/s/"):
+                raise ValueError(f"{identifier}: an external demo must be a Google Apps Script web app link")
+        elif not safe_local_path(project["demo"]["href"]).is_file():
             raise ValueError(f"{identifier}: demo page does not exist")
         if project.get("code_url"):
             code = urlsplit(project["code_url"])

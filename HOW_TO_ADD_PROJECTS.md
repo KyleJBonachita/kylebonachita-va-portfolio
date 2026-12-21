@@ -66,6 +66,8 @@ If you omit `demo`, the button opens a guided sample walkthrough built from the 
 }
 ```
 
+To open a live Google Apps Script web app instead, set `href` to its full `https://script.google.com/macros/s/.../exec` link. The builder accepts no other outside links for demos, and the button opens the web app in a new tab.
+
 Keep the `detail` link pointed at the full case study. The two buttons should give visitors different ways to explore the work.
 
 ## Show an improvement percentage honestly
