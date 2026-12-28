@@ -1,6 +1,220 @@
 {
   "projects": [
     {
+      "id": "smm-onboarding-kit",
+      "category": "automation",
+      "title": "Social Media Client Onboarding Kit",
+      "meta": [
+        "Zapier kit",
+        "For social media managers"
+      ],
+      "badge": "Zapier",
+      "demo": {"href": "https://kylejbonachita.github.io/portfolio-projects-repository/demos/smm-onboarding-kit/", "label": "Try the live demo", "note": "Fill the intake form and watch the setup"},
+      "summary": "A Zapier kit for social media managers: one intake form creates the client's Drive folder, brand brief, Notion record and Trello checklist, then sends the welcome email and kickoff invite.",
+      "stack": [
+        "Zapier",
+        "Google Forms",
+        "Google Docs",
+        "Notion",
+        "Trello",
+        "Gmail",
+        "Google Calendar",
+        "Slack"
+      ],
+      "detail": "work/smm-onboarding-kit.html",
+      "overview": "One intake form sets up a new client in under a minute: folder, brand brief, client page, onboarding checklist, welcome email with page-access steps, kickoff invite and a team alert.",
+      "highlights": [
+        "Nine steps from one form",
+        "Clear next steps for the client",
+        "Page access without sharing passwords"
+      ],
+      "outcome": "A reusable template shown with a fictional agency and client. Time saved depends on each business, so no figure is claimed.",
+      "images": [
+        {
+          "src": "assets/demo-smm-onboarding-kit.webp",
+          "alt": "Social Media Client Onboarding Kit demo: the Zapier steps after a new client signs up",
+          "caption": "The live demo: every Zapier step done for a new client."
+        }
+      ],
+      "workflow": [
+        {
+          "title": "Intake",
+          "detail": "The client fills one Google Form."
+        },
+        {
+          "title": "Set up",
+          "detail": "Drive folder, brand brief and Notion client page."
+        },
+        {
+          "title": "Plan",
+          "detail": "A Trello card with eight onboarding tasks."
+        },
+        {
+          "title": "Welcome",
+          "detail": "Welcome email, kickoff invite and a Slack alert."
+        }
+      ]
+    },
+    {
+      "id": "b2b-billing-tracker",
+      "category": "automation",
+      "title": "B2B Client Billing Tracker",
+      "meta": [
+        "Make + Airtable",
+        "For agencies with business clients"
+      ],
+      "badge": "Make",
+      "demo": {"href": "https://kylejbonachita.github.io/portfolio-projects-repository/demos/b2b-billing-tracker/", "label": "Try the live demo", "note": "Send invoices, skip days, take payments"},
+      "summary": "A billing system for small B2B agencies: Airtable holds clients, invoices and payments, and three Make scenarios send monthly invoices, chase late payments by how late they are, and record what comes in.",
+      "stack": [
+        "Make",
+        "Airtable",
+        "Google Docs",
+        "Google Drive",
+        "Gmail",
+        "Slack"
+      ],
+      "detail": "work/b2b-billing-tracker.html",
+      "overview": "Invoices go out on the 1st as PDFs, reminders escalate politely from email to a phone call, and payments update Airtable on their own, including part payments.",
+      "highlights": [
+        "Monthly invoices as PDFs",
+        "Reminders by how late each invoice is",
+        "Full and part payments recorded"
+      ],
+      "outcome": "A working design shown with a fictional agency and amounts. Collection times depend on each client, so no figure is claimed.",
+      "images": [
+        {
+          "src": "assets/demo-b2b-billing-tracker.webp",
+          "alt": "B2B Client Billing Tracker demo: the Make invoicing scenario and the Airtable base",
+          "caption": "The live demo: monthly invoices created and emailed by Make."
+        }
+      ],
+      "workflow": [
+        {
+          "title": "Bill",
+          "detail": "Create, fill and email each retainer invoice."
+        },
+        {
+          "title": "Remind",
+          "detail": "A friendly email, a second email, then a call."
+        },
+        {
+          "title": "Collect",
+          "detail": "A payment webhook updates the invoice."
+        },
+        {
+          "title": "Track",
+          "detail": "Airtable views for outstanding and overdue."
+        }
+      ]
+    },
+    {
+      "id": "content-calendar",
+      "category": "automation",
+      "title": "Content Calendar Autopilot",
+      "meta": [
+        "Notion + Make",
+        "Client approval and auto-publishing"
+      ],
+      "badge": "Make",
+      "demo": {"href": "https://kylejbonachita.github.io/portfolio-projects-repository/demos/content-calendar/", "label": "Try the live demo", "note": "Approve a post and watch it go live"},
+      "summary": "A content calendar in Notion where clients approve each post from an email, and Make publishes approved posts to Facebook and Instagram on time, then logs the post links.",
+      "stack": [
+        "Notion",
+        "Make",
+        "Gmail",
+        "Facebook Pages",
+        "Instagram",
+        "Slack"
+      ],
+      "detail": "work/content-calendar.html",
+      "overview": "Posts are planned in Notion, the client approves each one from their inbox, and approved posts publish themselves on time with the links saved back to the calendar.",
+      "highlights": [
+        "One-click approval from email",
+        "Nothing goes live without approval",
+        "Post links logged for reports"
+      ],
+      "outcome": "Shown with a fictional café and replica Facebook and Instagram pages. Nothing is posted anywhere from the demo.",
+      "images": [
+        {
+          "src": "assets/demo-content-calendar.webp",
+          "alt": "Content Calendar Autopilot demo: the Make publishing scenario and the Notion calendar",
+          "caption": "The live demo: an approved post published by Make."
+        }
+      ],
+      "workflow": [
+        {
+          "title": "Plan",
+          "detail": "Posts, captions and times in Notion."
+        },
+        {
+          "title": "Approve",
+          "detail": "The client approves or asks for changes by email."
+        },
+        {
+          "title": "Publish",
+          "detail": "Approved posts go out at their time."
+        },
+        {
+          "title": "Log",
+          "detail": "Post links are written back to Notion."
+        }
+      ]
+    },
+    {
+      "id": "weekly-report",
+      "category": "automation",
+      "title": "RLD Resort Weekly Report",
+      "meta": [
+        "n8n workflow",
+        "Designed for RLD Resort"
+      ],
+      "badge": "n8n",
+      "demo": {"href": "https://kylejbonachita.github.io/portfolio-projects-repository/demos/weekly-report/", "label": "Try the live demo", "note": "Run Monday's report and change the data"},
+      "summary": "An n8n workflow that turns the past week of RLD Resort inquiries in Notion into a Monday report: the numbers, a chart and a short summary, sent by email and Slack and saved in Notion and Google Sheets.",
+      "stack": [
+        "n8n",
+        "Notion",
+        "QuickChart",
+        "Gmail",
+        "Slack",
+        "Google Sheets"
+      ],
+      "detail": "work/weekly-report.html",
+      "overview": "Every Monday at 7:00 the owners get one page: inquiries, guests, bookings, reply time, the busiest day and what needs attention, all calculated from the inquiries database.",
+      "highlights": [
+        "Numbers calculated from the data",
+        "Chart and plain-language summary",
+        "Week-by-week history in Sheets"
+      ],
+      "outcome": "Designed for my client RLD Resort and shown with fictional inquiries. Every number in the demo is calculated live from the sample rows.",
+      "images": [
+        {
+          "src": "assets/demo-weekly-report.webp",
+          "alt": "RLD Resort Weekly Report demo: the n8n workflow and the Monday email",
+          "caption": "The live demo: Monday's report built from the Notion rows."
+        }
+      ],
+      "workflow": [
+        {
+          "title": "Read",
+          "detail": "Last 14 days of inquiries from Notion."
+        },
+        {
+          "title": "Crunch",
+          "detail": "A Code node compares the two weeks."
+        },
+        {
+          "title": "Explain",
+          "detail": "A chart and a three-sentence summary."
+        },
+        {
+          "title": "Share",
+          "detail": "Email, Slack, Notion and a Sheets row."
+        }
+      ]
+    },
+    {
       "id": "appscripter",
       "category": "automation",
       "title": "Appscripter",
@@ -300,6 +514,60 @@
         {"title": "Build", "detail": "Design and build the site, island guide and inquiry form."},
         {"title": "Launch", "detail": "Publish on Cloudflare and check it on phones and desktops."},
         {"title": "Manage", "detail": "Keep content, photos and guest inquiries up to date, billed hourly."}
+      ]
+    },
+    {
+      "id": "rld-inquiry-autopilot",
+      "featured": true,
+      "category": "automation",
+      "title": "RLD Resort Inquiry Autopilot",
+      "meta": [
+        "n8n workflow",
+        "Designed for RLD Resort"
+      ],
+      "badge": "n8n",
+      "demo": {"href": "https://kylejbonachita.github.io/portfolio-projects-repository/demos/rld-inquiry-autopilot/", "label": "Try the live demo", "note": "Submit a real form and watch every step"},
+      "summary": "An n8n workflow for RLD Resort's reservation form: an AI Agent sorts each inquiry, every real one becomes a Notion lead and a Trello card, the guest gets a reply, and a daily check follows up.",
+      "stack": [
+        "n8n",
+        "AI Agent",
+        "Notion",
+        "Trello",
+        "Gmail",
+        "Slack"
+      ],
+      "detail": "work/rld-inquiry-autopilot.html",
+      "overview": "Every inquiry is handled the same way within a minute: cleaned, sorted by an AI Agent that only uses the resort's own facts, logged, answered and followed up, with events and big groups approved by a person first.",
+      "highlights": [
+        "Instant replies for simple inquiries",
+        "Slack approval for events and big groups",
+        "Daily follow-ups, at most two per guest"
+      ],
+      "outcome": "Designed for my client RLD Resort and shown here with fictional guests. It has not run on the resort's live inquiries yet, so no response-time improvement is claimed.",
+      "images": [
+        {
+          "src": "assets/demo-rld-inquiry-autopilot.webp",
+          "alt": "RLD Resort Inquiry Autopilot demo: the n8n workflow waiting for approval in Slack",
+          "caption": "The live demo: an event inquiry waiting for approval in Slack."
+        }
+      ],
+      "workflow": [
+        {
+          "title": "Receive",
+          "detail": "The website form posts each inquiry to n8n."
+        },
+        {
+          "title": "Sort",
+          "detail": "An AI Agent classifies it and drafts a reply from the resort's facts."
+        },
+        {
+          "title": "Log",
+          "detail": "A Notion lead and a Trello card with a checklist."
+        },
+        {
+          "title": "Reply",
+          "detail": "An instant email, or approval in Slack first."
+        }
       ]
     },
     {
@@ -766,11 +1034,11 @@
       "category": "data-operations",
       "title": "Credit Card Anomaly Detection",
       "meta": [
-        "Undergraduate thesis",
+        "BS Computer Science thesis",
         "NORSU · 2024"
       ],
       "badge": "Thesis",
-      "summary": "My undergraduate thesis: a One-Class SVM tuned with grid search to flag unusual credit card transactions for human review, rebuilt as a live simulation.",
+      "summary": "My BS Computer Science thesis: a One-Class SVM tuned with grid search to flag unusual credit card transactions for human review, rebuilt as a live simulation.",
       "stack": [
         "Python",
         "scikit-learn",

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061113">
+  <meta name="description" content="RLD Resort Inquiry Autopilot case study by Kyle Josef M. Bonachita: a n8n workflow for rld resort's reservation form.">
+  <title>RLD Resort Inquiry Autopilot | Kyle Josef M. Bonachita</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script src="../theme.js"></script>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../theme.css">
+  <link rel="stylesheet" href="../skin.css">
+  <link rel="stylesheet" href="../case-details.css">
+  <script defer src="../site-config.js"></script>
+  <script defer src="../site.js"></script>
+  <script defer src="../flow.js"></script>
+</head>
+<body data-page="case">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top"><div class="container nav-shell">
+    <a class="brand" href="../index.html" aria-label="Portfolio home"><strong data-owner-name>Kyle Josef M. Bonachita</strong><span>Virtual Assistant · Automation</span></a>
+    <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="site-nav" id="primary-nav" aria-label="Main navigation"><a href="../index.html#services">Services</a><a href="../index.html#projects">Projects</a><a href="../index.html#pricing">Pricing</a><a href="../index.html#about">About</a><a class="nav-contact" href="../index.html#contact">Contact ↗</a></nav>
+  </div></header>
+  <main id="main">
+    <section class="page-hero"><div class="container">
+      <a class="breadcrumb" href="../index.html#projects">← Back to projects</a>
+      <p class="eyebrow">AUTOMATION / N8N · RLD RESORT</p>
+      <h1>RLD Resort Inquiry Autopilot</h1>
+      <p class="page-lead">An n8n workflow I designed for my client RLD Resort's real reservation form. It reads, sorts, logs and answers every inquiry within a minute, and follows up with guests who go quiet.</p>
+      <div class="hero-actions"><a class="button button-primary" href="https://kylejbonachita.github.io/portfolio-projects-repository/demos/rld-inquiry-autopilot/" target="_blank" rel="noopener noreferrer">Try the live demo <span aria-hidden="true">↗</span></a></div>
+      <dl class="case-facts"><div><dt>ROLE</dt><dd>Workflow design and build</dd></div><div><dt>FORMAT</dt><dd>Two n8n workflows</dd></div><div><dt>TOOLS</dt><dd>n8n, AI Agent with Gemini, Notion, Trello, Gmail, Slack</dd></div><div><dt>STATUS</dt><dd>Designed; demo with fictional guests</dd></div></dl>
+    </div></section>
+    <section class="case-section"><div class="container">
+      <figure class="case-media"><img src="../assets/demo-rld-inquiry-autopilot.webp" width="1280" height="800" alt="RLD Resort Inquiry Autopilot demo: the n8n workflow waiting for approval in Slack" loading="lazy"><figcaption>The live demo: an event inquiry waiting for approval in Slack. Sample data only.</figcaption></figure>
+      <div class="case-detail"><h2>The problem</h2><div><p>RLD Resort's inquiries arrive through the website form, Messenger, WhatsApp and email. Each one has to be read, logged, answered and followed up by hand, and a slow reply can lose a booking.</p></div></div>
+      <div class="case-detail"><h2>Why I built it</h2><div><p>I manage the resort's website, so I designed the next step: every inquiry handled the same way within a minute, with a person still in charge of anything unusual.</p></div></div>
+      <div class="case-detail"><h2>What I built</h2><div><ul><li>A Webhook that receives the resort's real form fields, and a Code node that cleans names, mobile numbers and dates.</li><li>An AI Agent with a Gemini chat model that sorts each inquiry, spots spam, suggests a room or setup and drafts a reply, using only the facts on the resort's Rooms &amp; FAQ page in Notion. It never quotes prices.</li><li>A Notion lead and a Trello card with a four-step checklist for every real inquiry, plus a Gmail reply and a Slack alert.</li><li>A Slack approval step for private events, groups of 20 or more and special requests.</li><li>A second workflow that runs every morning and follows up with guests who haven't answered in two days, at most twice.</li></ul></div></div>
+      <div class="case-detail"><h2>What it changes</h2><div><p>Simple inquiries get an accurate reply within a minute, day or night. Events and big groups wait for a person to approve the draft, and nobody is forgotten because the follow-up check runs every day.</p></div></div>
+      <div class="case-status"><strong>About the demo:</strong> The demo uses RLD Resort's real visit types, rooms and contact channels with fictional guests. The AI step is simulated with rules in the browser; the real workflow uses n8n's AI Agent node. Nothing is sent to any of these services.</div>
+    </div></section>
+    <div class="container next-project"><span>NEXT PROJECT</span><a href="./smm-onboarding-kit.html">Social Media Client Onboarding Kit ↗</a></div>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span>© <span data-year>2026</span> <span data-owner-name>Kyle Josef M. Bonachita</span></span><span>Virtual assistant · Automation · Web</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
