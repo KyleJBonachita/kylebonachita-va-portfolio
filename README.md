@@ -1,44 +1,56 @@
-# Kyle Josef M. Bonachita — Developer & Automation Portfolio
+# Kyle Josef M. Bonachita: Virtual Assistant & Automation Portfolio
 
-A static portfolio for internal tools, automation, and data operations. It opens in dark mode; its header switch saves a light-mode choice in the browser.
+A client-facing portfolio for my virtual assistant, automation and web work. It shows the services I offer, real projects written up as short case studies, live demos and clear pricing.
 
-![Portfolio desktop preview](./preview.png)
+**Live site:** [kylejbonachita.github.io/kylebonachita-va-portfolio](https://kylejbonachita.github.io/kylebonachita-va-portfolio/), also at [kylebonachita-va-portfolio.siquijor.workers.dev](https://kylebonachita-va-portfolio.siquijor.workers.dev/)
 
-## Explore the work
+![Portfolio homepage: flowing teal lines of light on a dark background, the typed title "VIRTUAL ASSISTANT", and Hire Me and View Resume buttons](./preview.png)
 
-Scroll through all three specialties or use the project chooser to focus on one. Deep links such as `#automation`, `#web-development`, and `#data-operations` work with browser history. Each card opens a project preview with a slide gallery, image zoom, a case-study link, and a demo link. Cards remain readable and link to their case studies when JavaScript is unavailable.
+## Who it's for
 
-- **Automation:** Appscripter, Gery Robot Assistant, Morning Tech Team reminder, Session Segregator, and NVIDIA Session Hub.
-- **Web development and technical tools:** NVGS Ticketing System, Device Custody Tracker, Tech Support Ticketing System, Foot Pedal Configurator, and RFID Attendance Management.
-- **Data operations:** Inventory CSV Cleanup Demo, Equipment Inventory & Handoffs, Hotel Booking Record Review, Sales & Inventory Record Review, and an earlier transaction-analysis study.
+Small businesses, founders and teams who need dependable help with admin, data, customer support and website work, and who want the repetitive parts automated instead of done by hand every week.
 
-The NVGS and Gery case studies link to their public source. NVGS documents a completed fake-data pilot; its production import and some deployment steps remain to be confirmed. Gery's model API code is optional and disabled by default, so the portfolio makes no claim of live LLM API use. The internal-tool previews and guided walkthroughs use illustrative or invented content. The inventory cleanup demo uses fictional rows and lets visitors filter, exclude or restore rows, then export ready records and a complete review trail. The hotel and e-commerce pages publish aggregate results from locally analyzed datasets and include reproducible Python scripts. No raw booking, order, customer, address, inventory-price, or internal work records are included in the site. The hotel review script can optionally create a **private local** review CSV; keep that output out of the repository. The ticketing case study includes one clearly labeled hypothetical impact calculation; it is not a measured project result.
+## What's inside
 
-## Run locally
+- **Services:** workflow automation, website build and management, admin and data work with quality checks, customer and guest support, tech support, and AI assistants and agents.
+- **Why work with me:** what clients gain, such as hours back every week, fewer mistakes and faster replies, plus a side-by-side look at hiring me versus doing it alone with AI tools.
+- **Real results:** the RLD Resort website and tools I built for the NVIDIA teams I support at HCLTech, and what each one does for the people who use it.
+- **Work experience:** my roles at HCLTech on NVIDIA projects, in customer service and in IT support.
+- **16 case studies in three areas:** automation, web development and data operations, with filters. Each one has a write-up and a live link, demo or walkthrough.
+- **Pricing:** website projects start at ₱20,000 depending on size and complexity. Websites and automations can be priced per project or by the hour, and VA and support work is billed by the hour.
+- **Tools and certifications:** automation platforms such as n8n, Zapier, Make and Power Automate, Google Workspace and Microsoft 365, AI assistants, and my certificates from Google Cloud, NVIDIA, HCLTech, Microsoft and EF SET.
+- **Contact:** a message form, email, Upwork, LinkedIn and a link to my developer portfolio.
 
-From this folder:
+## Featured work
 
-    python -m http.server 8000
+| Project | What it is |
+| --- | --- |
+| [RLD Resort Website](https://kylejbonachita.github.io/kylebonachita-va-portfolio/work/rld-resort.html) | Client project. A website for an island resort in Siquijor with an interactive island guide and an inquiry form. I built it and still manage it by the hour. [See it live](https://rldresort.siquijor.workers.dev/). |
+| [NVGS Ticketing System](https://kylejbonachita.github.io/kylebonachita-va-portfolio/work/nvgs-server.html) | A Django and PostgreSQL support platform with role-filtered queues, ticket history and a notification worker. |
+| [NVIDIA Session Hub](https://kylejbonachita.github.io/kylebonachita-va-portfolio/work/session-hub.html) | A Google Apps Script intake hub for robotics sessions, with validated inputs and routing to sheet-based trackers. |
+| [Gery Robot Assistant](https://kylejbonachita.github.io/kylebonachita-va-portfolio/work/gery-assistant.html) | A support assistant that turns approved documents into searchable answers and guided troubleshooting. |
+| [Morning Tech Team Reminder](https://kylejbonachita.github.io/kylebonachita-va-portfolio/work/teams-reminder.html) | A weekday Microsoft Teams reminder built in Power Automate, with a run history for troubleshooting. |
+| [Credit Card Anomaly Detection](https://kylejbonachita.github.io/kylebonachita-va-portfolio/work/ocsvm-anomaly.html) | My undergraduate thesis: a One-Class SVM tuned with grid search to flag unusual transactions for review. [Open the live notebook](https://kylejbonachita.github.io/portfolio-projects-repository/demos/credit-card-anomaly/). |
+| [RFID Attendance Management System](https://kylejbonachita.github.io/kylebonachita-va-portfolio/work/rfid-attendance.html) | My high school thesis at Siquijor State College, rebuilt as a gate display and an office program. [Try the live demo](https://kylejbonachita.github.io/portfolio-projects-repository/demos/rfid-attendance/). |
+| [Hotel Booking Record Review](https://kylejbonachita.github.io/kylebonachita-va-portfolio/lab/hotel-qa.html) | A data-quality check of 36,275 reservations that narrows staff review down to 115 records. [Try the live demo](https://kylejbonachita.github.io/portfolio-projects-repository/demos/hotel-booking-review/). |
+| [Sales & Inventory Record Review](https://kylejbonachita.github.io/kylebonachita-va-portfolio/work/ecommerce-operations.html) | A reconciliation of 128,975 order lines that finds the real follow-ups without deleting a single valid sale. [Try the live demo](https://kylejbonachita.github.io/portfolio-projects-repository/demos/sales-inventory-review/). |
+| [Inventory CSV Cleanup Demo](https://kylejbonachita.github.io/kylebonachita-va-portfolio/lab/data-cleanup.html) | A browser demo that standardizes an inventory file, flags rows for review and exports a ready list with a full review trail. |
 
-Open `http://localhost:8000/`. The site uses HTML, CSS, JavaScript, SVG, and Python scripts. The site itself needs no web framework or bundler; `scripts/build_portfolio.py` regenerates static cards and gallery data after you edit `projects.json`.
+## Design
 
-## Reproduce the data checks
+Built on my [developer portfolio](https://kylejbonachita.github.io/)'s design, so the two sites belong together: the same intro screen, typed title, floating pill menu, glowing outline buttons, "Title - ACCENT!" headings, project cards with a browser bar, experience timeline and certificate cards. It uses teal and amber instead of green, and instead of the main site's floating particles, slow threads of light drift behind every page with small lights travelling along them.
 
-The source datasets are supplied separately and are not included here. Pass your local CSV paths to the scripts:
+## Built with
 
-    python scripts/hotel_qa.py "Hotel Reservations.csv" hotel-summary.json
-    python scripts/ecommerce_qa.py "Amazon Sale Report.csv" "Sale Report.csv" --output ecommerce-summary.json
+HTML, CSS and JavaScript, with no framework. The project cards and process diagrams are generated from one project list, so every project stays consistent. The site is hosted on GitHub Pages and Cloudflare.
 
-The hotel command also accepts `--review-csv ../private-review.csv` to write flagged source rows **outside this repository** for human follow-up. Its JSON output contains aggregate counts only. The e-commerce command reports counts at the order-line level and treats cancellation status and the separate inventory snapshot as context. CSV and XLSX files are ignored by Git here to reduce the chance of committing source or review data.
+## Privacy
 
-## Add or update projects
+No client or company records appear on this site. Internal-tool previews use illustrative or invented content, and the data case studies publish aggregate results only.
 
-The project list lives in `projects.json`. Add images under `assets/`, edit the project entry, then run:
+## Work with me
 
-    python scripts/build_portfolio.py
-
-The builder updates static homepage cards, `projects-data.js`, and an illustrated workflow slide for each project. Each card displays the project's `stack` as skill badges. You can add as many images as you like in a project's `images` list, and add a public source link with `code_url`. Use `templates/project-case.html` as a starting page for a new case study. See [HOW_TO_ADD_PROJECTS.md](./HOW_TO_ADD_PROJECTS.md) for a complete walkthrough.
-
-## Update details
-
-Edit `site-config.js` for contact links, name, and location. `projects.json` controls project cards and galleries; the generated homepage cards are in `index.html`. Case studies are in `work/` and `lab/`, guided previews in `demo/`, and aggregate data in `data/`.
+- **Upwork:** [Hire me on Upwork](https://www.upwork.com/freelancers/~0198d0217fe9fdda79?mp_source=share)
+- **Email:** kylejosefbonachita@gmail.com
+- **LinkedIn:** [linkedin.com/in/kylejosef](https://www.linkedin.com/in/kylejosef/)
+- **Developer portfolio:** [kylejbonachita.github.io](https://kylejbonachita.github.io/)

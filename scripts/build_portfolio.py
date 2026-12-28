@@ -22,9 +22,20 @@ DATA_JS = ROOT / "projects-data.js"
 GALLERY_DIR = ROOT / "assets" / "gallery"
 CATEGORIES = ("automation", "web-development", "data-operations")
 PALETTES = {
-    "automation": ("#102442", "#a6c0ff", "#273f68"),
-    "web-development": ("#2e1c2b", "#ffaf91", "#553643"),
-    "data-operations": ("#0c2e27", "#91e3bc", "#1c5041"),
+    "automation": ("#06201f", "#5eead4", "#0b3a37"),
+    "web-development": ("#211a07", "#fbbf24", "#3d3011"),
+    "data-operations": ("#061a26", "#7dd3fc", "#0c3247"),
+}
+EXTERNAL_DEMOS = {"script.google.com": "/macros/s/", "rldresort.siquijor.workers.dev": "/", "kylejbonachita.github.io": "/portfolio-projects-repository/demos/"}
+
+AREAS = {"automation": "Automation", "web-development": "Web Development", "data-operations": "Data Operations"}
+ICONS = {
+    "FileText": '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>',
+    "Play": '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>',
+    "Eye": '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg>',
+    "ExternalLink": '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path></svg>',
+    "SiGithub": '<svg stroke="currentColor" fill="currentColor" stroke-width="0" role="img" viewBox="0 0 24 24" aria-hidden="true" focusable="false" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>',
+    "ListChecks": '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 17 2 2 4-4"></path><path d="m3 7 2 2 4-4"></path><path d="M13 6h8"></path><path d="M13 12h8"></path><path d="M13 18h8"></path></svg>',
 }
 
 
@@ -76,55 +87,59 @@ def build_diagram(project: dict) -> str:
     )
 
 
-def render_card(project: dict) -> str:
+def demo_label(href: str) -> str:
+    host = urlsplit(href).netloc
+    if host == "script.google.com":
+        return "Live App"
+    if host == "kylejbonachita.github.io":
+        return "Live Demo"
+    if host:
+        return "Live Site"
+    return "Walkthrough" if href.startswith("demo/walkthrough.html") else "Try Demo"
+
+
+def render_card(project: dict, index: int) -> str:
     esc = html.escape
-    image = project["slides"][0]
+    image = project["images"][0]
     detail = "./" + project["detail"]
     external_demo = bool(urlsplit(project["demo"]["href"]).scheme)
     demo = project["demo"]["href"] if external_demo else "./" + project["demo"]["href"]
     demo_target = ' target="_blank" rel="noopener noreferrer"' if external_demo else ""
-    visual_class = {"automation": "visual--automation", "web-development": "visual--web", "data-operations": "visual--data"}[project["category"]]
-    card_class = "chapter-project"
-    stack = "".join(f"<li>{esc(skill)}</li>" for skill in project["stack"])
+    demo_icon = ICONS["Eye"] if external_demo else ICONS["Play"]
+    address = f"https://kylejbonachita.github.io/kylebonachita-va-portfolio/{project['detail']}"
+    stack = "".join(f'<li class="tech-chip">{esc(skill)}</li>' for skill in project["stack"])
     code_link = (
-        f'<a class="chapter-project-code" href="{esc(project["code_url"])}">View code <span aria-hidden="true">↗</span></a>'
+        f'<a class="project-btn project-btn-icon" href="{esc(project["code_url"])}" target="_blank" rel="noopener noreferrer" aria-label="View the code on GitHub" title="View the code on GitHub">{ICONS["SiGithub"]}</a>'
         if project.get("code_url") else ""
     )
     return (
-        f'          <article class="{card_class}" data-project-id="{esc(project["id"])}" data-reveal>\n'
-        f'            <a class="chapter-project-visual {visual_class}" href="{esc(detail)}" data-open-project="{esc(project["id"])}" aria-label="Preview {esc(project["title"])}">'
-        f'<img src="./{esc(image["src"])}" alt="{esc(image["alt"])}" width="1200" height="720" loading="lazy"><span class="project-visual-cta" aria-hidden="true">View gallery ↗</span></a>\n'
-        f'            <div class="chapter-project-content"><div class="chapter-project-meta"><span>{esc(project["meta"][0])}</span><span>{esc(project["meta"][1])}</span></div>'
-        f'<h3>{esc(project["title"])}</h3><p>{esc(project["summary"])}</p><ul class="project-skills" aria-label="Skills used">{stack}</ul>'
-        f'<div class="chapter-project-actions">'
-        f'<a class="chapter-project-link" href="{esc(detail)}">See more <span aria-hidden="true">↗</span></a>'
-        f'<a class="chapter-project-demo" href="{esc(demo)}"{demo_target}>Try demo <span aria-hidden="true">↗</span></a>'
-        f'{code_link}'
-        f'</div></div>\n'
+        f'          <article class="project-card reveal" data-category="{project["category"]}" style="--i: {index % 3}">\n'
+        f'            <div class="project-card-header"><span class="project-tag"><span class="tag-dot" aria-hidden="true"></span>{AREAS[project["category"]]}</span>'
+        f'<span class="project-badge">{esc(project["badge"])}</span></div>\n'
+        f'            <a class="project-mockup" href="{esc(detail)}" aria-label="Read the case study: {esc(project["title"])}">'
+        f'<span class="mockup-bar" aria-hidden="true"><span class="mockup-dot red"></span><span class="mockup-dot yellow"></span><span class="mockup-dot green"></span>'
+        f'<span class="mockup-url">{esc(address)}</span></span>'
+        f'<span class="mockup-img-container"><img src="./{esc(image["src"])}" alt="" class="mockup-img" loading="lazy" decoding="async" width="1200" height="720">'
+        f'<span class="mockup-overlay" aria-hidden="true"><span class="mockup-overlay-link"><span>Read Case Study</span>{ICONS["ExternalLink"]}</span></span></span></a>\n'
+        f'            <h3>{esc(project["title"])}</h3>\n'
+        f'            <dl class="project-origin"><div><dt>{ICONS["ListChecks"]}Type</dt><dd>{esc(project["meta"][0])}</dd></div>'
+        f'<div><dt>{ICONS["FileText"]}Focus</dt><dd>{esc(project["meta"][1])}</dd></div></dl>\n'
+        f'            <p>{esc(project["summary"])}</p>\n'
+        f'            <ul class="project-tech-stack" aria-label="{esc(project["title"])} tools">{stack}</ul>\n'
+        f'            <div class="project-links"><a class="project-btn is-primary" href="{esc(detail)}">{ICONS["FileText"]}Case Study</a>'
+        f'<a class="project-btn" href="{esc(demo)}"{demo_target}>{demo_icon}{demo_label(project["demo"]["href"])}</a>{code_link}</div>\n'
         '          </article>'
     )
 
 
-def replace_cards(document: str, category: str, cards: str) -> str:
-    start_marker = f"<!-- PROJECT-CARDS:{category}:START -->"
-    end_marker = f"<!-- PROJECT-CARDS:{category}:END -->"
-    if start_marker in document and end_marker in document:
-        before, remainder = document.split(start_marker, 1)
-        _, after = remainder.split(end_marker, 1)
-        return before + start_marker + "\n" + cards + "\n          " + end_marker + after
-
-    section_pattern = re.compile(
-        rf'(<section class="chapter [^"]+" id="{re.escape(category)}".*?<div class="chapter-projects">)(.*?)(\n        </div>\n      </div>\n    </section>)',
-        re.S,
-    )
-    result, count = section_pattern.subn(
-        lambda match: match.group(1) + f"\n          {start_marker}\n{cards}\n          {end_marker}" + match.group(3),
-        document,
-        count=1,
-    )
-    if count != 1:
-        raise ValueError(f"Could not locate the {category} card grid in index.html")
-    return result
+def replace_cards(document: str, cards: str) -> str:
+    start_marker = "<!-- PROJECT-CARDS:all:START -->"
+    end_marker = "<!-- PROJECT-CARDS:all:END -->"
+    if start_marker not in document or end_marker not in document:
+        raise ValueError("index.html needs the PROJECT-CARDS:all markers inside the project grid")
+    before, remainder = document.split(start_marker, 1)
+    _, after = remainder.split(end_marker, 1)
+    return before + start_marker + "\n" + cards + "\n          " + end_marker + after
 
 
 def main() -> None:
@@ -144,6 +159,8 @@ def main() -> None:
             raise ValueError(f"Unknown category for {identifier}")
         if len(project["meta"]) != 2 or len(project["workflow"]) < 2 or len(project["workflow"]) > 4:
             raise ValueError(f"{identifier}: use two metadata labels and two to four workflow steps")
+        if not project.get("badge") or len(project["badge"]) > 14:
+            raise ValueError(f"{identifier}: add a short badge (14 characters at most)")
         if not safe_local_path(project["detail"]).is_file():
             raise ValueError(f"{identifier}: detail page does not exist")
         for image in project["images"]:
@@ -165,8 +182,9 @@ def main() -> None:
             }
         demo = urlsplit(project["demo"]["href"])
         if demo.scheme or demo.netloc:
-            if demo.scheme != "https" or demo.netloc != "script.google.com" or not demo.path.startswith("/macros/s/"):
-                raise ValueError(f"{identifier}: an external demo must be a Google Apps Script web app link")
+            prefix = EXTERNAL_DEMOS.get(demo.netloc)
+            if demo.scheme != "https" or prefix is None or not demo.path.startswith(prefix):
+                raise ValueError(f"{identifier}: external demo links must point to an approved live site")
         elif not safe_local_path(project["demo"]["href"]).is_file():
             raise ValueError(f"{identifier}: demo page does not exist")
         if project.get("code_url"):
@@ -175,9 +193,8 @@ def main() -> None:
                 raise ValueError(f"{identifier}: code_url must link to Kyle's GitHub repository")
 
     page = INDEX.read_text(encoding="utf-8")
-    for category in CATEGORIES:
-        cards = "\n".join(render_card(project) for project in projects if project["category"] == category)
-        page = replace_cards(page, category, cards)
+    ordered = sorted(projects, key=lambda project: not project.get("featured", False))
+    page = replace_cards(page, "\n".join(render_card(project, index) for index, project in enumerate(ordered)))
     INDEX.write_text(page, encoding="utf-8")
     DATA_JS.write_text(
         "/* Generated from projects.json by scripts/build_portfolio.py. */\n"

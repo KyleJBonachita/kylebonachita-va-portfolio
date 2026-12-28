@@ -276,6 +276,7 @@
       demoUnavailable.hidden = Boolean(demoHref);
       if (demoHref) {
         tryDemo.href = demoHref;
+        tryDemo.textContent = entry.demo.label || "Try demo";
         if (/^https?:\/\//i.test(demoHref) && new URL(demoHref, document.baseURI).origin !== window.location.origin) {
           tryDemo.target = "_blank";
           tryDemo.rel = "noopener noreferrer";

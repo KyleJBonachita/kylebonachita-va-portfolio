@@ -6,3 +6,7 @@ qa/
 *.csv
 *.xlsx
 private/
+
+# Maintenance notes and the case-study template stay on this laptop
+HOW_TO_ADD_PROJECTS.md
+templates/

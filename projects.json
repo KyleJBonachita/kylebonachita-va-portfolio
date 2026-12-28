@@ -8,6 +8,7 @@
         "Built tool",
         "Source backup workflow"
       ],
+      "badge": "Tool",
       "summary": "A local dashboard and CLI for backing up Google Apps Script source, with a review step before any optional publication.",
       "stack": [
         "Node.js",
@@ -57,6 +58,8 @@
         "Public source",
         "Document-grounded support"
       ],
+      "badge": "Open source",
+      "demo": {"href": "https://kylejbonachita.github.io/portfolio-projects-repository/demos/gery-assistant/", "label": "Try the live demo", "note": "Runs in your browser with sample data"},
       "summary": "A support assistant that turns approved documents into searchable answers and guided troubleshooting, with optional model API steps.",
       "stack": [
         "Node.js",
@@ -96,6 +99,8 @@
         "Built workflow",
         "Power Automate"
       ],
+      "badge": "Workflow",
+      "demo": {"href": "https://kylejbonachita.github.io/portfolio-projects-repository/demos/teams-reminder/", "label": "Try the live demo", "note": "Runs in your browser with sample data"},
       "summary": "A weekday Teams reminder that prompts the tech team to log its daily work and leaves a run history for troubleshooting.",
       "stack": [
         "Power Automate",
@@ -144,6 +149,8 @@
         "Built desktop tool",
         "Robotics session processing"
       ],
+      "badge": "Desktop app",
+      "demo": {"href": "https://kylejbonachita.github.io/portfolio-projects-repository/demos/session-segregator/", "label": "Try the live demo", "note": "Runs in your browser with sample data"},
       "summary": "A Python GUI that separates even and odd session episodes into LI1 and LI2 outputs and prepares the corresponding descriptions.",
       "stack": [
         "Python",
@@ -192,6 +199,7 @@
         "Built Apps Script hub",
         "Structured session intake"
       ],
+      "badge": "Apps Script",
       "summary": "A centralized intake flow for robotics sessions, with validated inputs, task selection, and traceable routing to sheet-based outputs.",
       "stack": [
         "Google Apps Script",
@@ -239,6 +247,62 @@
       ]
     },
     {
+      "id": "rld-resort",
+      "category": "web-development",
+      "title": "RLD Resort Website",
+      "meta": [
+        "Client project",
+        "Built and managed"
+      ],
+      "badge": "Client",
+      "featured": true,
+      "summary": "A website for an island resort in Siquijor that shows off the stay, guides guests around the island, and lets them send their dates in a few taps.",
+      "stack": [
+        "JavaScript",
+        "Vite",
+        "GSAP",
+        "Leaflet",
+        "Cloudflare"
+      ],
+      "detail": "work/rld-resort.html",
+      "code_url": "https://github.com/KyleJBonachita/rld-resort-webpage",
+      "overview": "I designed, built and launched the resort's website, then stayed on to manage it by the hour: content and photo updates, guest inquiries, booking coordination and upkeep.",
+      "highlights": [
+        "One-page story that moves from morning to night",
+        "Inquiry form with Messenger, WhatsApp or email",
+        "Interactive Siquijor island guide and map"
+      ],
+      "outcome": "Live and actively maintained. My website projects start at ₱20,000 depending on size and complexity, and ongoing management is billed by the hour.",
+      "images": [
+        {
+          "src": "assets/rld-resort-home.jpg",
+          "alt": "RLD Resort homepage with the resort name, a short welcome, inquiry buttons and a photo of a garden-side cottage",
+          "caption": "The homepage: a warm beach look, the main features at a glance and a one-tap WhatsApp inquiry."
+        },
+        {
+          "src": "assets/rld-resort-guide.jpg",
+          "alt": "Siquijor Island Guide page with category filters, a list of places sorted by distance and a map of the island with markers",
+          "caption": "The Siquijor Island Guide: filters, distances from the resort and an interactive map."
+        },
+        {
+          "src": "assets/rld-resort-events.jpg",
+          "alt": "Events section showing decorated birthday celebrations at the resort, a list of occasions and a Plan an event button",
+          "caption": "The events section invites birthdays, reunions and other celebrations."
+        }
+      ],
+      "demo": {
+        "href": "https://rldresort.siquijor.workers.dev/",
+        "label": "Visit live site",
+        "note": "The live resort website. It opens in a new tab."
+      },
+      "workflow": [
+        {"title": "Brief", "detail": "Learn what guests ask about and what the resort wants to show."},
+        {"title": "Build", "detail": "Design and build the site, island guide and inquiry form."},
+        {"title": "Launch", "detail": "Publish on Cloudflare and check it on phones and desktops."},
+        {"title": "Manage", "detail": "Keep content, photos and guest inquiries up to date, billed hourly."}
+      ]
+    },
+    {
       "id": "nvgs-server",
       "category": "web-development",
       "title": "NVGS Ticketing System",
@@ -246,6 +310,8 @@
         "Public source",
         "Ticketing pilot"
       ],
+      "badge": "Open source",
+      "demo": {"href": "https://kylejbonachita.github.io/portfolio-projects-repository/demos/nvgs-ticketing/", "label": "Try the live demo", "note": "Runs in your browser with sample data"},
       "summary": "A Django and PostgreSQL support platform with role-filtered APIs, ticket history, a notification worker, and a documented Ubuntu deployment path.",
       "stack": [
         "Python",
@@ -280,30 +346,33 @@
     {
       "id": "device-custody",
       "category": "web-development",
-      "title": "Device Custody Tracker",
+      "title": "iPhone Pair Tracker",
       "meta": [
-        "Built web app",
-        "Current version in testing"
+        "Built Apps Script web app",
+        "Device custody"
       ],
-      "summary": "A responsive Apps Script and Sheets tool for device inventory, temporary checkout, returns, condition review, and shift audits.",
+      "badge": "Web app",
+      "demo": {"href": "https://kylejbonachita.github.io/portfolio-projects-repository/demos/iphone-pair-tracker/", "label": "Try the live demo", "note": "Runs in your browser with sample data"},
+      "summary": "A custody tracker for production iPhone pairs: QR checkout, returns with inspection, issues, end-of-shift audits and Teams reports.",
       "stack": [
         "Google Apps Script",
         "Google Sheets",
-        "JavaScript"
+        "JavaScript",
+        "QR scanning"
       ],
       "detail": "work/device-custody.html",
       "overview": "A shared device record and handoff history help support staff see who has an item and what happened at each transfer.",
       "highlights": [
-        "Individual device records",
-        "Checkout, return, and condition steps",
-        "Event history for shift review"
+        "QR checkout with an inspection of each phone",
+        "Returns, issues and end-of-shift audits",
+        "Teams-ready hourly and end-of-day reports"
       ],
       "outcome": "The latest version is in testing; no production improvement percentage is claimed.",
       "images": [
         {
-          "src": "assets/device-flow.svg",
-          "alt": "Illustrative device checkout and return workflow using fictional labels",
-          "caption": "Illustrative workflow using fictional device labels."
+          "src": "assets/demo-iphone-pair-tracker.webp",
+          "alt": "iPhone Pair Tracker live demo with fictional devices",
+          "caption": "The live demo: fictional devices, same workflow."
         }
       ],
       "workflow": [
@@ -333,6 +402,8 @@
         "Built Apps Script tool",
         "Support operations"
       ],
+      "badge": "Apps Script",
+      "demo": {"href": "https://kylejbonachita.github.io/portfolio-projects-repository/demos/gr00t-ticketing/", "label": "Try the live demo", "note": "Runs in your browser with sample data"},
       "summary": "A ticket workflow with intake, assignment, status changes, role permissions, history, and notification handling.",
       "stack": [
         "Google Apps Script",
@@ -381,6 +452,8 @@
         "Built desktop utility",
         "Production input setup"
       ],
+      "badge": "Desktop app",
+      "demo": {"href": "https://kylejbonachita.github.io/portfolio-projects-repository/demos/foot-pedal-configurator/", "label": "Try the live demo", "note": "Runs in your browser with sample data"},
       "summary": "A desktop GUI for detecting input devices and mapping pedal, keyboard, or mouse actions to keys, strings, and macros.",
       "stack": [
         "Python",
@@ -425,26 +498,30 @@
     {
       "id": "rfid-attendance",
       "category": "web-development",
-      "title": "RFID Attendance Management",
+      "title": "RFID Attendance Management System",
       "meta": [
-        "Built technical system",
-        "Attendance records"
+        "High school thesis",
+        "Siquijor State College"
       ],
-      "summary": "An Arduino and RFID system that captures identification and timestamped attendance events for centralized records.",
+      "badge": "Thesis",
+      "summary": "My high school thesis at Siquijor State College: a Java program, an Arduino and an RFID reader that recorded every time-in and time-out in a central database, recreated as a live demo.",
       "stack": [
+        "Java",
         "Arduino",
         "RFID",
         "Database"
       ],
       "detail": "work/rfid-attendance.html",
-      "overview": "The system turns a physical card scan into a structured attendance event that staff can review in one place.",
+      "overview": "An Arduino read each ID card through an RFID reader and sent the number to a Java program, which saved a timestamped attendance record in a central database. The files were lost, so the demo recreates it from my past records.",
       "highlights": [
-        "RFID reader and microcontroller",
-        "Timestamped attendance capture",
-        "Central record management"
+        "Java program, Arduino and RFID reader",
+        "Timestamped time-in and time-out records",
+        "Recreated gate display and office program"
       ],
-      "outcome": "The earlier portfolio documents a working demonstration. A measured change in accuracy or processing time is not available.",
+      "outcome": "It replaced the handwritten attendance sheet and was demonstrated live for the thesis. The recreated demo uses fictional students; no measured change in processing time is claimed.",
+      "demo": {"href": "https://kylejbonachita.github.io/portfolio-projects-repository/demos/rfid-attendance/", "label": "Try the live demo", "note": "Recreated from my past records"},
       "images": [
+        {"src": "assets/demo-rfid-attendance.webp", "alt": "RFID Attendance live demo: the gate display after a student taps in", "caption": "The live demo: the gate display after a student taps in."},
         {
           "src": "assets/legacy/rfid-attendance-preview.svg",
           "alt": "Conceptual RFID attendance system preview",
@@ -478,6 +555,7 @@
         "Interactive demo",
         "Fictional inventory data"
       ],
+      "badge": "Live demo",
       "summary": "Clean a sample inventory file: standardize fields, filter review rows, exclude records with undo, and export a ready list plus review trail.",
       "stack": [
         "JavaScript",
@@ -526,48 +604,51 @@
     {
       "id": "device-inventory",
       "category": "data-operations",
-      "title": "Equipment Inventory & Handoffs",
+      "title": "NVIDIA Asset Management Portal",
       "meta": [
-        "Built inventory tool",
-        "Equipment records"
+        "Built Apps Script web app",
+        "Equipment inventory"
       ],
-      "summary": "Track each device's status, custodian, checkout, return, and condition so a support team can reconcile equipment across shifts.",
+      "badge": "Tool",
+      "demo": {"href": "https://kylejbonachita.github.io/portfolio-projects-repository/demos/asset-portal/", "label": "Try the live demo", "note": "Runs in your browser with sample data"},
+      "summary": "An inventory portal for production equipment: registration with smart suggestions, action queues, assignments and management summaries.",
       "stack": [
+        "Google Apps Script",
         "Google Sheets",
-        "Apps Script",
-        "Inventory tracking"
+        "JavaScript",
+        "Charts"
       ],
-      "detail": "work/device-custody.html",
-      "overview": "The inventory view of a built support tool: register equipment, update custody as it moves, and keep its history available for the next shift.",
+      "detail": "work/asset-portal.html",
+      "overview": "A proper front end on top of a shared equipment sheet: guided registration, live queues for what needs action, and copy-ready management summaries.",
       "highlights": [
-        "One record per device",
-        "Custodian, checkout, return, and condition history",
-        "Shift review of current equipment status"
+        "Registration with smart suggestions and a barcode mode",
+        "Action queues for the items that need attention",
+        "Duplicate-serial checks and management summaries"
       ],
-      "outcome": "The latest tool version is in testing; record quality and time savings have not been measured in production.",
+      "outcome": "Replaced free-typing in a large shared sheet with guided registration and live queues. Time saved has not been measured, so no percentage is claimed.",
       "images": [
         {
-          "src": "assets/device-flow.svg",
-          "alt": "Fictional device checkout and return record flow",
-          "caption": "Illustrative device record flow with fictional labels."
+          "src": "assets/demo-asset-portal.webp",
+          "alt": "NVIDIA Asset Management Portal live demo with fictional equipment",
+          "caption": "The live demo: fictional equipment, same workflow."
         }
       ],
       "workflow": [
         {
           "title": "Register",
-          "detail": "Create one record per physical device."
+          "detail": "Add equipment with suggestions and a duplicate-serial check."
         },
         {
-          "title": "Check out",
-          "detail": "Record who has the device and its current status."
+          "title": "Act",
+          "detail": "Work the queues: ready to release, with issue, needs owner."
         },
         {
-          "title": "Return",
-          "detail": "Log return condition and any issue."
+          "title": "Assign",
+          "detail": "Release items and record who holds them."
         },
         {
-          "title": "Reconcile",
-          "detail": "Compare current equipment status with the event history."
+          "title": "Report",
+          "detail": "Copy the generated management summary."
         }
       ]
     },
@@ -579,6 +660,7 @@
         "Dataset exercise",
         "Reservation records"
       ],
+      "badge": "Dataset",
       "summary": "Check 36,275 reservation rows for invalid arrival dates and zero-night stays, then give staff a focused list of 115 records to review.",
       "stack": [
         "Python",
@@ -595,17 +677,14 @@
       ],
       "outcome": "115 of 36,275 rows (0.32%) need review under the two named rules. This is a dataset finding, not a measured process improvement.",
       "images": [
+        {"src": "assets/demo-hotel-booking-review.webp", "alt": "Hotel Booking Record Review live demo: the 115 flagged bookings with a fix open", "caption": "The live demo: real totals, synthetic stand-in rows."},
         {
           "src": "assets/hotel-qa-preview.svg",
           "alt": "Illustrative booking record review with aggregate counts",
           "caption": "Aggregate counts from the supplied dataset; no booking records published."
         }
       ],
-      "demo": {
-        "href": "lab/hotel-qa.html#demo",
-        "label": "Try demo",
-        "note": "Interactive queue with invented bookings"
-      },
+      "demo": {"href": "https://kylejbonachita.github.io/portfolio-projects-repository/demos/hotel-booking-review/", "label": "Try the live demo", "note": "Real totals, synthetic stand-in rows"},
       "workflow": [
         {
           "title": "Check columns",
@@ -633,6 +712,8 @@
         "Dataset exercise",
         "Sales and inventory files"
       ],
+      "badge": "Dataset",
+      "demo": {"href": "https://kylejbonachita.github.io/portfolio-projects-repository/demos/sales-inventory-review/", "label": "Try the live demo", "note": "Real totals, invented rows to resolve"},
       "summary": "Filter incomplete sales lines, review possible duplicates without losing valid items, and compare sale SKUs with a separate inventory list.",
       "stack": [
         "Python",
@@ -649,6 +730,7 @@
       ],
       "outcome": "6,617 of 7,195 sales SKUs appear in the separate inventory list. Its date is unknown, so this cannot establish stockouts or fulfillment impact.",
       "images": [
+        {"src": "assets/demo-sales-inventory-review.webp", "alt": "Sales and Inventory Record Review live demo: the validation report", "caption": "The live demo: each check with its real count and example rows."},
         {
           "src": "assets/ecommerce-qa-preview.svg",
           "alt": "Illustrative sales-line review and product-code comparison",
@@ -682,26 +764,30 @@
     {
       "id": "ocsvm-anomaly",
       "category": "data-operations",
-      "title": "Transaction Review (ML Study)",
+      "title": "Credit Card Anomaly Detection",
       "meta": [
-        "Earlier technical study",
-        "ML analysis"
+        "Undergraduate thesis",
+        "NORSU · 2024"
       ],
-      "summary": "An earlier Python study that prepares transaction data and uses One-Class SVM to surface unusual records for human review.",
+      "badge": "Thesis",
+      "summary": "My undergraduate thesis: a One-Class SVM tuned with grid search to flag unusual credit card transactions for human review, rebuilt as a live simulation.",
       "stack": [
         "Python",
         "scikit-learn",
-        "Model evaluation"
+        "One-Class SVM",
+        "Grid Search"
       ],
       "detail": "work/ocsvm-anomaly.html",
-      "overview": "This earlier technical study explores how data preparation and model settings affect which unusual transaction records are flagged for a person to inspect.",
+      "overview": "Optimized OC-SVM Using Grid Search for Enhanced Credit Card Anomaly Detection: how tuning the model's two settings changes which transactions are flagged for a person to inspect.",
       "highlights": [
-        "Preprocessing and scaling",
-        "One-Class SVM parameter search",
-        "Analysis of evaluated output"
+        "One-Class SVM trained on normal spending",
+        "Grid search over ν and γ, scored by F1",
+        "A notebook you can re-run in the browser"
       ],
-      "outcome": "The earlier portfolio reports a model result, but the evaluation setup is not documented here, so no accuracy or business-improvement percentage is presented.",
+      "outcome": "On the notebook's sample data, tuning cuts false alarms from 303 to 6. The method matches the thesis; only the data are samples, so no thesis accuracy figure is claimed.",
+      "demo": {"href": "https://kylejbonachita.github.io/portfolio-projects-repository/demos/credit-card-anomaly/", "label": "Try the live demo", "note": "The thesis method on sample data"},
       "images": [
+        {"src": "assets/demo-credit-card-anomaly.webp", "alt": "Credit Card Anomaly Detection notebook showing the learned frontier", "caption": "The live notebook: the tuned model's learned frontier."},
         {
           "src": "assets/legacy/ocsvm-anomaly-preview.svg",
           "alt": "Conceptual OC-SVM anomaly analysis preview",

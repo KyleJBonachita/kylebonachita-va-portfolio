@@ -3,42 +3,45 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d141b">
-  <meta name="description" content="RFID Attendance System case study by Kyle Josef M. Bonachita: an Arduino and RFID prototype for timestamped attendance records.">
-  <title>RFID Attendance System | Kyle Josef M. Bonachita</title>
+  <meta name="theme-color" content="#061113">
+  <meta name="description" content="RFID Attendance Management System, the high school thesis of Kyle Josef M. Bonachita at Siquijor State College: an Arduino and RFID prototype for timestamped attendance, rebuilt as a live demo.">
+  <title>RFID Attendance Management System | Kyle Josef M. Bonachita</title>
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <script src="../theme.js"></script>
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="../theme.css">
+  <link rel="stylesheet" href="../skin.css">
   <link rel="stylesheet" href="../case-details.css">
   <script defer src="../site-config.js"></script>
   <script defer src="../site.js"></script>
+  <script defer src="../flow.js"></script>
 </head>
 <body data-page="case">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header" id="top"><div class="container nav-shell">
-    <a class="brand" href="../index.html" aria-label="Portfolio home"><strong data-owner-name>Kyle Josef M. Bonachita</strong><span>Developer · Automation</span></a>
+    <a class="brand" href="../index.html" aria-label="Portfolio home"><strong data-owner-name>Kyle Josef M. Bonachita</strong><span>Virtual Assistant · Automation</span></a>
     <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
-    <nav class="site-nav" id="primary-nav" aria-label="Main navigation"><a href="../index.html#work">Work</a><a href="../index.html#web-development">Web &amp; tools</a><a href="../index.html#about">About</a><a class="nav-contact" href="../index.html#contact">Contact <span aria-hidden="true">↗</span></a></nav>
+    <nav class="site-nav" id="primary-nav" aria-label="Main navigation"><a href="../index.html#services">Services</a><a href="../index.html#projects">Projects</a><a href="../index.html#pricing">Pricing</a><a href="../index.html#about">About</a><a class="nav-contact" href="../index.html#contact">Contact ↗</a></nav>
   </div></header>
   <main id="main">
     <section class="page-hero"><div class="container">
-      <a class="breadcrumb" href="../index.html#web-development">← Back to technical projects</a>
-      <p class="eyebrow">BUILT PROTOTYPE / HARDWARE + RECORDS</p>
-      <h1>RFID Attendance System</h1>
-      <p class="page-lead">An Arduino and RFID prototype that captures a card identifier and timestamp, then records the attendance event in a central database.</p>
-      <dl class="case-facts"><div><dt>ROLE</dt><dd>System development</dd></div><div><dt>FORMAT</dt><dd>Hardware and record workflow</dd></div><div><dt>TOOLS</dt><dd>Arduino, RFID, database</dd></div><div><dt>STATUS</dt><dd>Demonstrated prototype</dd></div></dl>
+      <a class="breadcrumb" href="../index.html#projects">← Back to technical projects</a>
+      <p class="eyebrow">HIGH SCHOOL THESIS / SIQUIJOR STATE COLLEGE</p>
+      <h1>RFID Attendance Management System</h1>
+      <p class="page-lead">My high school thesis at Siquijor State College: an Arduino reads each student's ID card through an RFID reader and passes the card number to a Java program, which records a timestamped attendance event in a central database. The original files are lost, so I recreated the system as a live demo from my past records.</p>
+      <div class="hero-actions"><a class="button button-primary" href="https://kylejbonachita.github.io/portfolio-projects-repository/demos/rfid-attendance/" target="_blank" rel="noopener noreferrer">Try the live demo <span aria-hidden="true">↗</span></a></div>
+      <dl class="case-facts"><div><dt>ROLE</dt><dd>System development</dd></div><div><dt>FORMAT</dt><dd>Java desktop program with RFID hardware</dd></div><div><dt>TOOLS</dt><dd>Java, Arduino, RFID reader, database</dd></div><div><dt>STATUS</dt><dd>Demonstrated live; recreated as a demo from my past records</dd></div></dl>
     </div></section>
     <section class="case-section"><div class="container">
       <figure class="case-media"><img src="../assets/legacy/rfid-attendance-preview.svg" width="960" height="540" alt="Conceptual path from RFID card reader to Arduino and centralized attendance records"><figcaption>Conceptual workflow graphic from my earlier portfolio. It does not contain real card IDs or attendance records.</figcaption></figure>
-      <div class="case-detail"><h2>The problem</h2><div><p>Manual attendance entries can be slow to collect and difficult to consolidate. A reliable event record needs both an identified card and the time it was read.</p></div></div>
-      <div class="case-detail"><h2>What I built</h2><div><ul><li>An RFID reader and Arduino flow for reading a card identifier.</li><li>Timestamped attendance events stored in a central database.</li><li>A simple interface to support review of captured records.</li></ul></div></div>
+      <div class="case-detail"><h2>What it was for</h2><div><p>Attendance in the high school department was written by hand, which was slow to collect and difficult to total. The system was built to replace that sheet: a reliable record needs both the student's card and the exact time it was read.</p></div></div>
+      <div class="case-detail"><h2>How it was made</h2><div><ul><li><b>Card reading:</b> an Arduino connected to an RFID reader read each student's ID card and sent the card number to the computer over USB.</li><li><b>Java program:</b> a Java desktop program received the card number, matched it to a registered student and decided whether it was a time-in or a time-out.</li><li><b>Database:</b> every event was saved with its timestamp in a central database.</li><li><b>Review:</b> the program let the office look up students and review the captured records in one place.</li></ul></div></div>
       <div class="case-detail"><h2>Operating procedure</h2><div><ol><li>Confirm the reader and database connection are ready before a session.</li><li>Present a registered card to the reader and confirm the capture response.</li><li>Review the recorded identifier and timestamp in the central record.</li><li>Investigate missing or repeated taps before using the log as an attendance report.</li></ol><p>This is a sensible deployment checklist. The earlier portfolio does not document the complete enrollment and exception-handling implementation.</p></div></div>
-      <div class="case-detail"><h2>How it helped</h2><div><p>The prototype replaced a handwritten event with a timestamped record that can be retrieved centrally. Its behavior was shown in a live demonstration, but this page does not claim a measured reduction in administrative time or a production deployment.</p></div></div>
-      <div class="case-status"><strong>Evidence and limits:</strong> The build and live demonstration are described in my earlier public portfolio. Hardware, database access, personal identifiers, and real attendance logs are not part of the website demo.</div>
+      <div class="case-detail"><h2>How it helped</h2><div><p>It replaced the handwritten attendance entry with a timestamped record that the office could pull up centrally, and it was demonstrated live for the thesis. This page doesn't claim a measured reduction in administrative time or a long-term deployment.</p><p>The live demo recreates the gate display and the office program, and adds a reader simulator, guardian texts and print-ready reports so visitors can try the whole flow.</p></div></div>
+      <div class="case-status"><strong>Evidence and limits:</strong> The build and live demonstration are described in my earlier public portfolio and recreated here from my past records. The demo uses fictional students; no hardware, database access, personal identifiers or real attendance logs are included.</div>
     </div></section>
-    <div class="container next-project"><span>BACK TO PROJECTS</span><a href="../index.html#work">Explore all work ↗</a></div>
+    <div class="container next-project"><span>BACK TO PROJECTS</span><a href="../index.html#projects">Explore all work ↗</a></div>
   </main>
-  <footer class="site-footer"><div class="container footer-inner"><span>© <span data-year>2026</span> <span data-owner-name>Kyle Josef M. Bonachita</span></span><span>Automation · Web development · Data operations</span><a href="#top">Back to top ↑</a></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><span>© <span data-year>2026</span> <span data-owner-name>Kyle Josef M. Bonachita</span></span><span>Virtual assistant · Automation · Web</span><a href="#top">Back to top ↑</a></div></footer>
 </body>
 </html>
