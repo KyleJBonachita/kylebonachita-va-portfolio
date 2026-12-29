@@ -30,6 +30,8 @@ EXTERNAL_DEMOS = {"script.google.com": "/macros/s/", "rldresort.siquijor.workers
 
 AREAS = {"automation": "Automation", "web-development": "Web Development", "data-operations": "Data Operations"}
 ICONS = {
+    "Images": '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 22H4a2 2 0 0 1-2-2V6"/><path d="m22 13-1.296-1.296a2.41 2.41 0 0 0-3.408 0L11 18"/><circle cx="12" cy="8" r="2"/><rect width="16" height="16" x="6" y="2" rx="2"/></svg>',
+    "Lock": '<svg class="lock" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>',
     "FileText": '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M10 9H8"></path><path d="M16 13H8"></path><path d="M16 17H8"></path></svg>',
     "Play": '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="6 3 20 12 6 21 6 3"></polygon></svg>',
     "Eye": '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg>',
@@ -108,10 +110,23 @@ def render_card(project: dict, index: int) -> str:
     demo_icon = ICONS["Eye"] if external_demo else ICONS["Play"]
     address = f"https://kylejbonachita.github.io/kylebonachita-va-portfolio/{project['detail']}"
     stack = "".join(f'<li class="tech-chip">{esc(skill)}</li>' for skill in project["stack"])
-    code_link = (
-        f'<a class="project-btn project-btn-icon" href="{esc(project["code_url"])}" target="_blank" rel="noopener noreferrer" aria-label="View the code on GitHub" title="View the code on GitHub">{ICONS["SiGithub"]}</a>'
-        if project.get("code_url") else ""
-    )
+    if project.get("video"):
+        video_link = f'<a class="project-btn is-small" href="{esc(project["video"])}" target="_blank" rel="noopener noreferrer" title="Watch the real tool on YouTube">{ICONS["Play"]}Video</a>'
+    else:
+        video_link = f'<span class="project-btn is-small is-disabled" aria-disabled="true" title="No video of the real tool yet">{ICONS["Play"]}Video</span>'
+    shots = project.get("shots") or []
+    if shots:
+        shots_link = (
+            f'<button type="button" class="project-btn is-small" data-shots="{esc(json.dumps(shots))}" data-shots-title="{esc(project["title"])}" '
+            f'title="{len(shots)} real screenshots of the tool">{ICONS["Images"]}Screenshots<span class="media-count">{len(shots)}</span></button>'
+        )
+    else:
+        shots_link = f'<span class="project-btn is-small is-disabled" aria-disabled="true" title="No shareable screenshots yet">{ICONS["Images"]}Screenshots</span>'
+    if project.get("code_url"):
+        code_link = f'<a class="project-btn is-small" href="{esc(project["code_url"])}" target="_blank" rel="noopener noreferrer" title="View the code on GitHub">{ICONS["SiGithub"]}{esc(project.get("code_label", "Code"))}</a>'
+    else:
+        note = project.get("code_note", "Private repository: the code isn't public")
+        code_link = f'<span class="project-btn is-small is-disabled" role="img" aria-label="{esc(note)}" title="{esc(note)}">{ICONS["SiGithub"]}Private{ICONS["Lock"]}</span>'
     return (
         f'          <article class="project-card reveal" data-category="{project["category"]}" style="--i: {index % 3}">\n'
         f'            <div class="project-card-header"><span class="project-tag"><span class="tag-dot" aria-hidden="true"></span>{AREAS[project["category"]]}</span>'
@@ -127,7 +142,8 @@ def render_card(project: dict, index: int) -> str:
         f'            <p>{esc(project["summary"])}</p>\n'
         f'            <ul class="project-tech-stack" aria-label="{esc(project["title"])} tools">{stack}</ul>\n'
         f'            <div class="project-links"><a class="project-btn is-primary" href="{esc(detail)}">{ICONS["FileText"]}Case Study</a>'
-        f'<a class="project-btn" href="{esc(demo)}"{demo_target}>{demo_icon}{demo_label(project["demo"]["href"])}</a>{code_link}</div>\n'
+            f'<a class="project-btn" href="{esc(demo)}"{demo_target}>{demo_icon}{demo_label(project["demo"]["href"])}</a></div>\n'
+        f'            <div class="project-media">{video_link}{shots_link}{code_link}</div>\n'
         '          </article>'
     )
 

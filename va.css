@@ -3161,3 +3161,44 @@ html.js .hero.is-ready .hero-content > :nth-child(6) { transition-delay: 0.6s; }
   .result-card,
   .hero-dev-link { transition: none; }
 }
+
+/* Second row on project cards: video, screenshots and code */
+.project-media {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.35fr) minmax(0, 0.95fr);
+  gap: 8px;
+  margin-top: 8px;
+}
+.project-media .project-btn.is-small {
+  position: relative;
+  min-height: 36px;
+  gap: 6px;
+  padding: 0 8px;
+  font-size: 0.76rem;
+  white-space: nowrap;
+}
+.project-media .project-btn.is-small svg { width: 14px; height: 14px; flex: none; }
+.project-media .media-count {
+  position: absolute;
+  top: -7px;
+  right: -6px;
+  min-width: 18px;
+  padding: 0 5px;
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 16px;
+  color: #04201c;
+  text-align: center;
+  background: var(--accent, #2dd4bf);
+  border-radius: 999px;
+}
+.project-media .project-btn.is-disabled {
+  color: rgba(230, 244, 241, 0.38);
+  cursor: not-allowed;
+  background: rgba(255, 255, 255, 0.02);
+  border-style: dashed;
+  box-shadow: none;
+}
+.project-media .project-btn.is-disabled:hover { color: rgba(230, 244, 241, 0.38); background: rgba(255, 255, 255, 0.02); transform: none; box-shadow: none; }
+.project-media .project-btn.is-disabled .lock { width: 12px; height: 12px; color: #fbbf24; }
+button.project-btn { font: inherit; cursor: pointer; }

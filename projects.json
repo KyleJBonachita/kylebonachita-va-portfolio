@@ -2,6 +2,8 @@
   "projects": [
     {
       "id": "smm-onboarding-kit",
+      "code_url": "https://github.com/KyleJBonachita/portfolio-projects-repository/tree/main/demos/smm-onboarding-kit",
+      "code_label": "Demo code",
       "category": "automation",
       "title": "Social Media Client Onboarding Kit",
       "meta": [
@@ -57,6 +59,8 @@
     },
     {
       "id": "b2b-billing-tracker",
+      "code_url": "https://github.com/KyleJBonachita/portfolio-projects-repository/tree/main/demos/b2b-billing-tracker",
+      "code_label": "Demo code",
       "category": "automation",
       "title": "B2B Client Billing Tracker",
       "meta": [
@@ -110,6 +114,8 @@
     },
     {
       "id": "content-calendar",
+      "code_url": "https://github.com/KyleJBonachita/portfolio-projects-repository/tree/main/demos/content-calendar",
+      "code_label": "Demo code",
       "category": "automation",
       "title": "Content Calendar Autopilot",
       "meta": [
@@ -163,6 +169,8 @@
     },
     {
       "id": "weekly-report",
+      "code_url": "https://github.com/KyleJBonachita/portfolio-projects-repository/tree/main/demos/weekly-report",
+      "code_label": "Demo code",
       "category": "automation",
       "title": "RLD Resort Weekly Report",
       "meta": [
@@ -216,6 +224,7 @@
     },
     {
       "id": "appscripter",
+      "code_note": "Private repository: the code isn't public",
       "category": "automation",
       "title": "Appscripter",
       "meta": [
@@ -307,6 +316,7 @@
     },
     {
       "id": "teams-reminder",
+      "code_note": "Built in Power Automate: there's no public code",
       "category": "automation",
       "title": "Morning Tech Team reminder",
       "meta": [
@@ -357,6 +367,17 @@
     },
     {
       "id": "session-segregator",
+      "code_url": "https://github.com/KyleJBonachita/groot-session-description-fixer",
+      "video": "https://youtu.be/GXA27zvzX7Y",
+      "shots": [
+        "https://res.cloudinary.com/dhltqqmya/image/upload/c_limit,w_1600/q_auto/f_auto/10-groot-session-fixer-tool-1_wnyce8.png",
+        "https://res.cloudinary.com/dhltqqmya/image/upload/c_limit,w_1600/q_auto/f_auto/10-groot-session-fixer-tool-2_uipdaa.png",
+        "https://res.cloudinary.com/dhltqqmya/image/upload/c_limit,w_1600/q_auto/f_auto/10-groot-session-fixer-tool-4-1_bfd4cm.png",
+        "https://res.cloudinary.com/dhltqqmya/image/upload/c_limit,w_1600/q_auto/f_auto/10-groot-session-fixer-tool-4-2_tu5uoa.png",
+        "https://res.cloudinary.com/dhltqqmya/image/upload/c_limit,w_1600/q_auto/f_auto/11-singlefile-description-fixer-tool-1_friqyf.png",
+        "https://res.cloudinary.com/dhltqqmya/image/upload/c_limit,w_1600/q_auto/f_auto/26-session-description-fixer-webapp-4_wuhycx.png",
+        "https://res.cloudinary.com/dhltqqmya/image/upload/c_limit,w_1600/q_auto/f_auto/26-session-description-fixer-webapp-5_ainrlh.png"
+      ],
       "category": "automation",
       "title": "Session Segregator",
       "meta": [
@@ -518,6 +539,8 @@
     },
     {
       "id": "rld-inquiry-autopilot",
+      "code_url": "https://github.com/KyleJBonachita/portfolio-projects-repository/tree/main/demos/rld-inquiry-autopilot",
+      "code_label": "Demo code",
       "featured": true,
       "category": "automation",
       "title": "RLD Resort Inquiry Autopilot",
@@ -613,6 +636,7 @@
     },
     {
       "id": "device-custody",
+      "code_note": "Private repository: the code isn't public",
       "category": "web-development",
       "title": "iPhone Pair Tracker",
       "meta": [
@@ -664,6 +688,7 @@
     },
     {
       "id": "ticketing-system",
+      "code_note": "Private repository: the code isn't public",
       "category": "web-development",
       "title": "Tech Support Ticketing System",
       "meta": [
@@ -714,6 +739,17 @@
     },
     {
       "id": "foot-pedal-configurator",
+      "video": "https://youtu.be/EH_pt2XcFVA",
+      "shots": [
+        "https://res.cloudinary.com/dhltqqmya/image/upload/c_limit,w_1600/q_auto/f_auto/18-footpedal-configurator-tool-1_ommd9r.png",
+        "https://res.cloudinary.com/dhltqqmya/image/upload/c_limit,w_1600/q_auto/f_auto/18-footpedal-configurator-tool-1-1_gxwi0n.png",
+        "https://res.cloudinary.com/dhltqqmya/image/upload/c_limit,w_1600/q_auto/f_auto/18-footpedal-configurator-tool-1-2_b4d7q5.png",
+        "https://res.cloudinary.com/dhltqqmya/image/upload/c_limit,w_1600/q_auto/f_auto/18-footpedal-configurator-tool-1-3_zfzurf.png",
+        "https://res.cloudinary.com/dhltqqmya/image/upload/c_limit,w_1600/q_auto/f_auto/18-footpedal-configurator-tool-1-4_pvkvzw.png",
+        "https://res.cloudinary.com/dhltqqmya/image/upload/c_limit,w_1600/q_auto/f_auto/18-footpedal-configurator-tool-1-5_t1v50f.png",
+        "https://res.cloudinary.com/dhltqqmya/image/upload/c_limit,w_1600/q_auto/f_auto/18-footpedal-configurator-tool-1-6_flstdp.png",
+        "https://res.cloudinary.com/dhltqqmya/image/upload/c_limit,w_1600/q_auto/f_auto/18-footpedal-configurator-tool-2_tc7qo1.png"
+      ],
       "category": "web-development",
       "title": "Foot Pedal Configurator",
       "meta": [
@@ -765,6 +801,7 @@
     },
     {
       "id": "rfid-attendance",
+      "code_note": "The original files were lost",
       "category": "web-development",
       "title": "RFID Attendance Management System",
       "meta": [
@@ -817,6 +854,7 @@
     },
     {
       "id": "data-quality-lab",
+      "code_url": "https://github.com/KyleJBonachita/kylebonachita-va-portfolio/tree/main/lab",
       "category": "data-operations",
       "title": "Inventory CSV Cleanup Demo",
       "meta": [
@@ -871,6 +909,7 @@
     },
     {
       "id": "device-inventory",
+      "code_note": "Private repository: the code isn't public",
       "category": "data-operations",
       "title": "NVIDIA Asset Management Portal",
       "meta": [
@@ -922,6 +961,7 @@
     },
     {
       "id": "hotel-qa",
+      "code_url": "https://github.com/KyleJBonachita/kylebonachita-va-portfolio/blob/main/scripts/hotel_qa.py",
       "category": "data-operations",
       "title": "Hotel Booking Record Review",
       "meta": [
@@ -974,6 +1014,7 @@
     },
     {
       "id": "ecommerce-qa",
+      "code_url": "https://github.com/KyleJBonachita/kylebonachita-va-portfolio/blob/main/scripts/ecommerce_qa.py",
       "category": "data-operations",
       "title": "Sales & Inventory Record Review",
       "meta": [
@@ -1031,6 +1072,7 @@
     },
     {
       "id": "ocsvm-anomaly",
+      "code_note": "Private repository: the code isn't public",
       "category": "data-operations",
       "title": "Credit Card Anomaly Detection",
       "meta": [
