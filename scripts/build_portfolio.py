@@ -26,7 +26,7 @@ PALETTES = {
     "web-development": ("#211a07", "#fbbf24", "#3d3011"),
     "data-operations": ("#061a26", "#7dd3fc", "#0c3247"),
 }
-EXTERNAL_DEMOS = {"script.google.com": "/macros/s/", "rldresort.siquijor.workers.dev": "/", "kylejbonachita.github.io": "/portfolio-projects-repository/demos/"}
+EXTERNAL_DEMOS = {"script.google.com": "/macros/s/", "rldresort.siquijor.workers.dev": "/", "kai-pdf.siquijor.workers.dev": "/", "baidph.siquijor.workers.dev": "/", "new-year.siquijor.workers.dev": "/", "kylejbonachita.github.io": "/portfolio-projects-repository/demos/"}
 
 AREAS = {"automation": "Automation", "web-development": "Web Development", "data-operations": "Data Operations"}
 ICONS = {

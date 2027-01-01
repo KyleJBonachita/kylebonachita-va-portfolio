@@ -538,6 +538,238 @@
       ]
     },
     {
+      "id": "kai-pdf",
+      "category": "web-development",
+      "title": "Kai PDF",
+      "meta": [
+        "Personal project",
+        "Free PDF tools"
+      ],
+      "badge": "Personal",
+      "summary": "19 free PDF tools that run right in your browser: merge, compress, convert, sign, protect and more. No uploads, no sign-up and no daily limit.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "pdf.js",
+        "WebAssembly",
+        "Cloudflare"
+      ],
+      "detail": "work/kai-pdf.html",
+      "code_url": "https://github.com/KyleJBonachita/kai-pdf",
+      "shots": [
+        "https://raw.githubusercontent.com/KyleJBonachita/kai-pdf/main/docs/preview.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/kai-pdf/main/docs/desk.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/kai-pdf/main/docs/jpg-to-pdf.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/kai-pdf/main/docs/compress.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/kai-pdf/main/docs/result.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/kai-pdf/main/docs/pdf-to-jpg.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/kai-pdf/main/docs/sign.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/kai-pdf/main/docs/mobile.jpg"
+      ],
+      "overview": "I got tired of PDF sites that cap how much you can do or ask for a subscription, so I learned how PDF tools work and built a free set that runs on your own device.",
+      "highlights": [
+        "Merge, split, compress, convert, edit, sign and protect",
+        "Files never leave your device",
+        "Previews show the result before you save"
+      ],
+      "outcome": "Live and free to use. On my laptop a 300-page PDF opens in under a second, and a 71 MB photo-heavy PDF compressed by 88% in about 4 seconds.",
+      "images": [
+        {
+          "src": "assets/kai-pdf-home.jpg",
+          "alt": "Kai PDF home page with a deep-sea blue hero reading Drop a PDF. Pick what to do., next to a drop zone",
+          "caption": "The home page: drop a PDF or an image, then pick what to do. Nothing is uploaded."
+        },
+        {
+          "src": "assets/kai-pdf-desk.jpg",
+          "alt": "The Kai PDF desk with three files and suggested tools for the selected PDF",
+          "caption": "The desk suggests tools that fit the files you picked."
+        },
+        {
+          "src": "assets/kai-pdf-compress.jpg",
+          "alt": "Compress PDF with a before and after slider comparing the original page with extreme compression",
+          "caption": "Compress shows the page before and after, so you can pick a level before saving."
+        }
+      ],
+      "demo": {
+        "href": "https://kai-pdf.siquijor.workers.dev/",
+        "label": "Visit live site",
+        "note": "The live site. It opens in a new tab."
+      },
+      "workflow": [
+        {
+          "title": "Drop",
+          "detail": "Drop or paste PDFs and images onto the desk."
+        },
+        {
+          "title": "Pick",
+          "detail": "Choose from the tools that fit the files you selected."
+        },
+        {
+          "title": "Preview",
+          "detail": "See the result on the page before you save it."
+        },
+        {
+          "title": "Save",
+          "detail": "Download the file. It never left your device."
+        }
+      ]
+    },
+    {
+      "id": "baid",
+      "category": "web-development",
+      "title": "BAID Website",
+      "meta": [
+        "My own brand",
+        "Brand site and shop"
+      ],
+      "badge": "My brand",
+      "summary": "The site for my clothing brand from Siquijor: an illustrated island story, tees you can flip from front to back, and a custom-print page with an instant quote.",
+      "stack": [
+        "JavaScript",
+        "Vite",
+        "GSAP",
+        "Lenis",
+        "Cloudflare"
+      ],
+      "detail": "work/baid.html",
+      "code_url": "https://github.com/KyleJBonachita/tshirt-business-website",
+      "shots": [
+        "https://raw.githubusercontent.com/KyleJBonachita/tshirt-business-website/main/docs/preview.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/tshirt-business-website/main/docs/hero-night.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/tshirt-business-website/main/docs/hero-dawn.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/tshirt-business-website/main/docs/tees.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/tshirt-business-website/main/docs/about.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/tshirt-business-website/main/docs/lines.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/tshirt-business-website/main/docs/lookbook.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/tshirt-business-website/main/docs/print.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/tshirt-business-website/main/docs/mobile.jpg"
+      ],
+      "overview": "I'm starting a small clothing brand, and I wanted its site to tell the story behind each tee instead of looking like every other shop template.",
+      "highlights": [
+        "An illustrated Siquijor that plays from night to morning",
+        "A front-and-back slider on every tee",
+        "Custom prints from 1 piece, with a quick quote"
+      ],
+      "outcome": "Live as a pre-launch site. Prices and shop links are placeholders until the shops open.",
+      "images": [
+        {
+          "src": "assets/baid-home.jpg",
+          "alt": "BAID home page: an illustrated Siquijor beach with four black tees pegged on a clothesline between two coconut palms",
+          "caption": "Drop 01 on the clothesline: the last moment of the night-to-morning story."
+        },
+        {
+          "src": "assets/baid-tees.jpg",
+          "alt": "BAID tee cards with a front and back slider on model photos, the price, sizes and where to buy",
+          "caption": "Each tee has a slider between the front and the back, plus the price, sizes and where to buy."
+        },
+        {
+          "src": "assets/baid-print.jpg",
+          "alt": "BAID Print page for custom shirts from 1 piece",
+          "caption": "BAID Print: custom shirts from 1 piece, with prices and a quick quote."
+        }
+      ],
+      "demo": {
+        "href": "https://baidph.siquijor.workers.dev/",
+        "label": "Visit live site",
+        "note": "The live site. It opens in a new tab."
+      },
+      "workflow": [
+        {
+          "title": "Story",
+          "detail": "Start with the island story and what baid means."
+        },
+        {
+          "title": "Tees",
+          "detail": "Flip each tee from front to back and read the idea behind it."
+        },
+        {
+          "title": "Lines",
+          "detail": "Meet the lines: LIKHA, SURI and LUTAS."
+        },
+        {
+          "title": "Print",
+          "detail": "Price a custom order from 1 piece."
+        }
+      ]
+    },
+    {
+      "id": "new-year-countdown",
+      "category": "web-development",
+      "title": "New Year Countdown",
+      "meta": [
+        "Personal project",
+        "Live web experience"
+      ],
+      "badge": "Personal",
+      "summary": "A live New Year countdown with fireworks I coded from scratch, a real crowd counting down the last ten seconds, and greeting links people can send each other.",
+      "stack": [
+        "TypeScript",
+        "WebGL2",
+        "Web Audio",
+        "Vite",
+        "Cloudflare"
+      ],
+      "detail": "work/new-year-countdown.html",
+      "code_url": "https://github.com/KyleJBonachita/new-year",
+      "shots": [
+        "https://raw.githubusercontent.com/KyleJBonachita/new-year/main/docs/midnight.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/new-year/main/docs/final-ten.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/new-year/main/docs/finale.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/new-year/main/docs/countdown.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/new-year/main/docs/share.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/new-year/main/docs/mobile-countdown.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/new-year/main/docs/mobile-greeting.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/new-year/main/docs/embed.jpg"
+      ],
+      "overview": "Most countdown pages are a timer on a stock video. I wanted one people could watch together, send to each other, and that sounds like New Year's Eve here in the Philippines.",
+      "highlights": [
+        "A fireworks engine written from scratch",
+        "Midnight in each visitor's own time zone",
+        "Personal greeting links and embed code"
+      ],
+      "outcome": "Live. It welcomed 2027 and holds 60 fps through the finale on an ordinary laptop graphics chip.",
+      "images": [
+        {
+          "src": "assets/new-year-midnight.jpg",
+          "alt": "Happy New Year 2027 over a harbour city at night, with a ring firework and the live badge",
+          "caption": "Midnight on the live site: Happy New Year 2027 over the harbour."
+        },
+        {
+          "src": "assets/new-year-final-ten.jpg",
+          "alt": "A giant gold 9 inside a clock dial with ten glowing ticks during the final countdown",
+          "caption": "The final ten seconds: giant gold numbers while a real crowd counts down."
+        },
+        {
+          "src": "assets/new-year-share.jpg",
+          "alt": "The share dialog with To and From fields and share buttons",
+          "caption": "Send a personal greeting: your names go on the countdown and into the fireworks."
+        }
+      ],
+      "demo": {
+        "href": "https://new-year.siquijor.workers.dev/",
+        "label": "Visit live site",
+        "note": "The live site. It opens in a new tab."
+      },
+      "workflow": [
+        {
+          "title": "Open",
+          "detail": "Open the link. The countdown follows your own time zone."
+        },
+        {
+          "title": "Count",
+          "detail": "The last minute becomes a dial, then a crowd counts down the final ten."
+        },
+        {
+          "title": "Celebrate",
+          "detail": "Fireworks, street noise and a party track at midnight."
+        },
+        {
+          "title": "Share",
+          "detail": "Send a personal link with your names in the fireworks."
+        }
+      ]
+    },
+    {
       "id": "rld-inquiry-autopilot",
       "code_url": "https://github.com/KyleJBonachita/portfolio-projects-repository/tree/main/demos/rld-inquiry-autopilot",
       "code_label": "Demo code",
