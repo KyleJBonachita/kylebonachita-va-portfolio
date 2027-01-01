@@ -770,6 +770,147 @@
       ]
     },
     {
+      "id": "sunpath",
+      "category": "web-development",
+      "title": "SunPath",
+      "meta": [
+        "Personal project",
+        "Interactive solar course"
+      ],
+      "badge": "Personal",
+      "summary": "An interactive solar course: 33 short lessons with live calculators, a six-step system designer and quick cards, with the beginner level in English or Taglish.",
+      "stack": [
+        "React",
+        "Vite",
+        "JavaScript",
+        "SVG"
+      ],
+      "detail": "work/sunpath.html",
+      "code_note": "Private repository: the code isn't public",
+      "shots": [
+        "assets/shots/sunpath-home.jpg",
+        "assets/shots/sunpath-widget.jpg",
+        "assets/shots/sunpath-energy.jpg",
+        "assets/shots/sunpath-parts.jpg",
+        "assets/shots/sunpath-cards.jpg",
+        "assets/shots/sunpath-tools.jpg",
+        "assets/shots/sunpath-taglish.jpg",
+        "assets/shots/sunpath-mobile.jpg"
+      ],
+      "overview": "Most solar guides are either too technical or trying to sell you something. I wanted one place that explains solar from zero and lets people try the numbers before they buy anything.",
+      "highlights": [
+        "Starts from zero, in English or Taglish",
+        "A live calculator or simulation in every lesson",
+        "A six-step designer from appliances to a parts list"
+      ],
+      "outcome": "Finished and tested on my laptop, with 24 passing tests. It isn't online yet, so the screenshots use the course's sample appliance list.",
+      "images": [
+        {
+          "src": "assets/sunpath-home.jpg",
+          "alt": "SunPath home page: Learn solar by doing, from what's a volt? to designing a full system, with the course levels in the sidebar",
+          "caption": "The home page. New to solar? Start Here explains it from zero, in English or Taglish."
+        },
+        {
+          "src": "assets/sunpath-widget.jpg",
+          "alt": "Series and parallel wiring lesson with a panel array builder: sliders, a wiring diagram and checks against the charge controller",
+          "caption": "Every lesson has a live tool. Here you wire panels and it checks them against the controller."
+        },
+        {
+          "src": "assets/sunpath-energy.jpg",
+          "alt": "System designer step 2: the sample appliance list with watts, quantity, hours per day and energy per day",
+          "caption": "The system designer starts from your appliances. This is the course's sample list."
+        }
+      ],
+      "workflow": [
+        {
+          "title": "Learn",
+          "detail": "Start from zero with short lessons in English or Taglish."
+        },
+        {
+          "title": "Try",
+          "detail": "Move the sliders in each lesson's calculator or simulation."
+        },
+        {
+          "title": "Plan",
+          "detail": "List your appliances and size the panels, battery and inverter."
+        },
+        {
+          "title": "Check",
+          "detail": "Get cable sizes, fuses and a parts list you can shop with."
+        }
+      ]
+    },
+    {
+      "id": "itabi",
+      "category": "web-development",
+      "title": "Itabi",
+      "meta": [
+        "Personal project",
+        "Tax tracker"
+      ],
+      "badge": "Personal",
+      "summary": "A tax tracker for self-employed Filipinos: log each day's earnings, see how much to set aside for the BIR, and get every return computed the way the BIR computes it.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Supabase",
+        "Vite",
+        "Vercel"
+      ],
+      "detail": "work/itabi.html",
+      "code_note": "Private repository: the code isn't public",
+      "shots": [
+        "assets/shots/itabi-dashboard.jpg",
+        "assets/shots/itabi-log.jpg",
+        "assets/shots/itabi-filing.jpg",
+        "assets/shots/itabi-calculators.jpg",
+        "assets/shots/itabi-guide.jpg",
+        "assets/shots/itabi-mobile.jpg"
+      ],
+      "overview": "I'm self-employed, and keeping up with the BIR was the confusing part. I built Itabi to tell me how much to set aside from each day's earnings and to work out every return.",
+      "highlights": [
+        "A daily log with a tax jar",
+        "8%, OSD or itemized, side by side",
+        "Every return and deadline, computed"
+      ],
+      "outcome": "Built for my own taxes, so it stays private. The screenshots use sample data on a sample date, and the tax engine passes its 15 tests.",
+      "images": [
+        {
+          "src": "assets/itabi-dashboard.jpg",
+          "alt": "Itabi dashboard with sample data: tax owed so far, the tax jar, the next BIR deadline and daily earnings",
+          "caption": "The dashboard, with sample data: what's owed so far, what's in the tax jar and the next BIR deadline."
+        },
+        {
+          "src": "assets/itabi-filing.jpg",
+          "alt": "Itabi filing page with sample data: a 1701Q quarterly return computed line by line, and a form to record the payment",
+          "caption": "Each return is worked out line by line, like on the form. Sample data."
+        },
+        {
+          "src": "assets/itabi-log.jpg",
+          "alt": "Itabi earnings log with sample entries grouped by month: client payments, expenses and tax jar savings",
+          "caption": "The earnings log, with sample entries: client payments, expenses and money set aside."
+        }
+      ],
+      "workflow": [
+        {
+          "title": "Log",
+          "detail": "Log each day's earnings, expenses and Form 2307 credits."
+        },
+        {
+          "title": "Set aside",
+          "detail": "See how much of each day to put in the tax jar."
+        },
+        {
+          "title": "File",
+          "detail": "Get each BIR return computed, with its deadline."
+        },
+        {
+          "title": "Record",
+          "detail": "Mark it filed and paid, with the reference number."
+        }
+      ]
+    },
+    {
       "id": "rld-inquiry-autopilot",
       "code_url": "https://github.com/KyleJBonachita/portfolio-projects-repository/tree/main/demos/rld-inquiry-autopilot",
       "code_label": "Demo code",

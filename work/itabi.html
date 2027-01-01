@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061113">
+  <meta name="description" content="Itabi: a tax tracker I built for self-employed Filipinos that shows what to set aside for the BIR and computes every return.">
+  <title>Itabi | Kyle Josef M. Bonachita</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <script src="../theme.js"></script>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../theme.css">
+  <link rel="stylesheet" href="../case-details.css">
+  <link rel="stylesheet" href="../skin.css">
+  <script defer src="../site-config.js"></script>
+  <script defer src="../site.js"></script>
+  <script defer src="../flow.js"></script>
+  <script defer src="../shots.js"></script>
+</head>
+<body data-page="case">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top"><div class="container nav-shell">
+    <a class="brand" href="../index.html" aria-label="Portfolio home"><strong data-owner-name>Kyle Josef M. Bonachita</strong><span>Virtual Assistant · Automation</span></a>
+    <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
+    <nav class="site-nav" id="primary-nav" aria-label="Main navigation"><a href="../index.html#services">Services</a><a href="../index.html#projects">Projects</a><a href="../index.html#pricing">Pricing</a><a href="../index.html#about">About</a><a class="nav-contact" href="../index.html#contact">Contact ↗</a></nav>
+  </div></header>
+  <main id="main">
+    <section class="page-hero"><div class="container">
+      <a class="breadcrumb" href="../index.html#projects">← Back to web projects</a>
+      <p class="eyebrow">Personal project / Web app</p>
+      <h1>Itabi</h1>
+      <p class="page-lead">A tax tracker for self-employed Filipinos. Log each day's earnings, see how much to set aside for the BIR, and get every return computed the way the BIR computes it. <em>Itabi</em> is Tagalog for &quot;set it aside&quot;.</p>
+      <div class="hero-actions"><a class="button button-primary" href="#screenshots" data-shots="[&quot;../assets/shots/itabi-dashboard.jpg&quot;,&quot;../assets/shots/itabi-log.jpg&quot;,&quot;../assets/shots/itabi-filing.jpg&quot;,&quot;../assets/shots/itabi-calculators.jpg&quot;,&quot;../assets/shots/itabi-guide.jpg&quot;,&quot;../assets/shots/itabi-mobile.jpg&quot;]" data-shots-title="Itabi">See all 6 screenshots</a></div>
+      <dl class="case-facts"><div><dt>MY ROLE</dt><dd>Idea, design and build</dd></div><div><dt>TOOLS</dt><dd>React, TypeScript, Vite, Tailwind CSS, Supabase (PostgreSQL), Vercel</dd></div><div><dt>PRIVACY</dt><dd>Private: it holds my own records</dd></div><div><dt>SCREENSHOTS</dt><dd>Sample data on a sample date</dd></div></dl>
+    </div></section>
+    <section class="case-section" id="screenshots"><div class="container">
+      <figure class="case-media"><img src="../assets/itabi-dashboard.jpg" alt="Itabi dashboard with sample data: tax owed so far, the tax jar, the next BIR deadline and daily earnings" width="1200" height="720" loading="lazy"><figcaption>The dashboard, with sample data: what's owed so far, what's in the tax jar and the next BIR deadline.</figcaption></figure>
+      <div class="case-detail"><h2>Why I built it</h2><div><p>I'm self-employed, and keeping up with the BIR was the confusing part. Should I pick 8% or graduated rates? When does the ₱250,000 run out? Quarterly returns are cumulative, some people also owe percentage tax, clients send Form 2307s, and a deadline moves when it lands on a weekend. A lot of people only find out what they owe on deadline day.</p><p>So I built Itabi for my own income first: I log what I earn each day, and it tells me how much to set aside and works out every return. Then I made it work for other self-employed Filipinos too, from delivery riders and ride-hailing drivers to online sellers, licensed professionals and small stores.</p></div></div>
+      <div class="case-detail"><h2>What I built</h2><div><ul class="case-list"><li><strong>A daily log</strong> for earnings, expenses, Form 2307 credits and the tax jar, with quick picks for where the money came from.</li><li><strong>Set-aside guidance.</strong> The dashboard shows the tax owed so far, what's in the tax jar, and how much of every ₱100 to put aside from now on.</li><li><strong>Every return, computed the BIR way:</strong> the cumulative 1701Q, the yearly ₱250,000 reduction under the 8% option, 2551Q percentage tax and Form 2307 credits, with each line shown like on the form.</li><li><strong>Deadlines that follow the rules,</strong> moved to the next working day when they fall on a weekend, with a record of when each return was filed and paid.</li><li><strong>Calculators</strong> that compare 8% with graduated rates (40% OSD or itemized) and work out how much to set aside per working day.</li><li><strong>Nine kinds of work,</strong> each with its own default option, income sources and expense categories.</li></ul></div></div>
+      <figure class="case-media"><img src="../assets/itabi-filing.jpg" alt="Itabi filing page with sample data: a 1701Q quarterly return computed line by line, and a form to record the payment" width="1200" height="720" loading="lazy"><figcaption>Each return is worked out line by line, like on the form. Sample data.</figcaption></figure>
+      <div class="case-detail"><h2>How it works</h2><div><p>It's a React and TypeScript app hosted on Vercel. Supabase handles the login and the database, with row-level security and sign-ups turned off, so only my account can get in.</p><p>Without Supabase it still runs and saves everything in the browser, and a backup file moves the data across. The tax engine has 15 tests, and the rules were last checked on December 18, 2026.</p></div></div>
+      <figure class="case-media"><img src="../assets/itabi-log.jpg" alt="Itabi earnings log with sample entries grouped by month: client payments, expenses and tax jar savings" width="1200" height="720" loading="lazy"><figcaption>The earnings log, with sample entries: client payments, expenses and money set aside.</figcaption></figure>
+      <div class="case-detail"><h2>Results</h2><div><ul class="case-list"><li>I built it for my own taxes, so it stays private: there's no public link, and only one account can sign in.</li><li>It works on a phone and can be added to the home screen like an app.</li><li>These screenshots use sample data on a sample date (August 5, 2026), not my real records.</li></ul></div></div>
+      <div class="case-status"><strong>Status:</strong> Private, for my own taxes. The screenshots use sample data.</div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span>© <span data-year>2026</span> <span data-owner-name>Kyle Josef M. Bonachita</span></span><span>Virtual assistant · Automation · Web</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
