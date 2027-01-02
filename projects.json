@@ -538,9 +538,9 @@
       ]
     },
     {
-      "id": "kai-pdf",
+      "id": "alon-pdf",
       "category": "web-development",
-      "title": "Kai PDF",
+      "title": "Alon PDF",
       "meta": [
         "Personal project",
         "Free PDF tools"
@@ -554,17 +554,17 @@
         "WebAssembly",
         "Cloudflare"
       ],
-      "detail": "work/kai-pdf.html",
-      "code_url": "https://github.com/KyleJBonachita/kai-pdf",
+      "detail": "work/alon-pdf.html",
+      "code_url": "https://github.com/KyleJBonachita/alon-pdf",
       "shots": [
-        "https://raw.githubusercontent.com/KyleJBonachita/kai-pdf/main/docs/preview.jpg",
-        "https://raw.githubusercontent.com/KyleJBonachita/kai-pdf/main/docs/desk.jpg",
-        "https://raw.githubusercontent.com/KyleJBonachita/kai-pdf/main/docs/jpg-to-pdf.jpg",
-        "https://raw.githubusercontent.com/KyleJBonachita/kai-pdf/main/docs/compress.jpg",
-        "https://raw.githubusercontent.com/KyleJBonachita/kai-pdf/main/docs/result.jpg",
-        "https://raw.githubusercontent.com/KyleJBonachita/kai-pdf/main/docs/pdf-to-jpg.jpg",
-        "https://raw.githubusercontent.com/KyleJBonachita/kai-pdf/main/docs/sign.jpg",
-        "https://raw.githubusercontent.com/KyleJBonachita/kai-pdf/main/docs/mobile.jpg"
+        "https://raw.githubusercontent.com/KyleJBonachita/alon-pdf/main/docs/preview.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/alon-pdf/main/docs/desk.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/alon-pdf/main/docs/jpg-to-pdf.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/alon-pdf/main/docs/compress.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/alon-pdf/main/docs/result.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/alon-pdf/main/docs/pdf-to-jpg.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/alon-pdf/main/docs/sign.jpg",
+        "https://raw.githubusercontent.com/KyleJBonachita/alon-pdf/main/docs/mobile.jpg"
       ],
       "overview": "I got tired of PDF sites that cap how much you can do or ask for a subscription, so I learned how PDF tools work and built a free set that runs on your own device.",
       "highlights": [
@@ -575,23 +575,23 @@
       "outcome": "Live and free to use. On my laptop a 300-page PDF opens in under a second, and a 71 MB photo-heavy PDF compressed by 88% in about 4 seconds.",
       "images": [
         {
-          "src": "assets/kai-pdf-home.jpg",
-          "alt": "Kai PDF home page with a deep-sea blue hero reading Drop a PDF. Pick what to do., next to a drop zone",
+          "src": "assets/alon-pdf-home.jpg",
+          "alt": "Alon PDF home page with a deep-sea blue hero reading Drop a PDF. Pick what to do., next to a drop zone",
           "caption": "The home page: drop a PDF or an image, then pick what to do. Nothing is uploaded."
         },
         {
-          "src": "assets/kai-pdf-desk.jpg",
-          "alt": "The Kai PDF desk with three files and suggested tools for the selected PDF",
+          "src": "assets/alon-pdf-desk.jpg",
+          "alt": "The Alon PDF desk with three files and suggested tools for the selected PDF",
           "caption": "The desk suggests tools that fit the files you picked."
         },
         {
-          "src": "assets/kai-pdf-compress.jpg",
+          "src": "assets/alon-pdf-compress.jpg",
           "alt": "Compress PDF with a before and after slider comparing the original page with extreme compression",
           "caption": "Compress shows the page before and after, so you can pick a level before saving."
         }
       ],
       "demo": {
-        "href": "https://kai-pdf.siquijor.workers.dev/",
+        "href": "https://alon-pdf.siquijor.workers.dev/",
         "label": "Visit live site",
         "note": "The live site. It opens in a new tab."
       },
